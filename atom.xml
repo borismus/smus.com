@@ -5,8 +5,159 @@
   <title>Boris Smus</title>
   <link href="https://smus.com/atom.xml" rel="self"/>
   <link href="https://smus.com"/>
-  <updated>2026-11-14T22:51:09-00:00</updated>
+  <updated>2026-11-28T23:13:17-00:00</updated>
   <id>https://smus.com/atom.xml</id>
+  
+  <entry>
+    <title>Everything fits in a Zwicky box</title>
+    <author><name>Boris Smus</name></author>
+    <link href="https://smus.com/everything-fits-in-a-zwicky-box"/>
+    
+    <updated>2026-11-28T09:00:00-00:00</updated>
+    
+    <id>https://smus.com/everything-fits-in-a-zwicky-box</id>
+    <content type="html">
+      <![CDATA[
+      <div>
+        <p>Working on <a href="https://invention.cards">Invention Cards</a>, I got used to seeing in retrospect how saddle, stirrups and lance add up to a <a href="https://invention.cards/story/knights/">mounted knight</a>. Going forward is harder: given a pile of parts and a vague goal, what do you build?</p>
+<p>In a <a href="https://www.ausairpower.net/JRB/strategic_game.pdf">famous briefing</a>, John Boyd asked his audience to picture four scenes. Imagine a ski slope, a motorboat towing a water skier behind it, a bicycle, and a toy tank. What could you create by taking these objects apart and reusing their parts? Then Boyd told the audience which parts to take. Once he'd handed you the skis, motor, handlebars, and treads, it was much easier to see the snowmobile. But how can we systematize this act of decomposition and generation? Could an AI tool help you choose the parts and propose assemblies?</p>
+<!--more-->
+
+<p>I went down a rabbit hole reading about systematic invention, from Koestler's <em>The Act of Creation</em> to Altshuller's <a href="/books/and-suddenly-the-inventor-appeared-by-genrikh-altshuller/">TRIZ</a>. The method I settled on was Fritz Zwicky's morphological box, because it was the most mechanical. The idea is simple enough: write down the axes of a design space, list a few options for each, and see what you get by combining them.</p>
+<p>This seemed like a fine job for a million eager interns. So I built a tool that takes a design brief, draws up a Zwicky box, and puts a model to work on the combinations. The model couldn't rule anything out: every combination, it said, could be made to work. But the box it drew up was good to argue with: every time I said what was wrong with it, I learned something about what I actually wanted to build.</p>
+<h1>From a design brief to a Zwicky box</h1>
+<p>Here is a generic Zwicky box for the space of two-person recreational boats:</p>
+<table>
+<thead>
+<tr>
+<th>Axis</th>
+<th>Option 1</th>
+<th>Option 2</th>
+<th>Option 3</th>
+<th>Option 4</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hull</td>
+<td>🔵 🟩 Monohull</td>
+<td>🔶 Catamaran</td>
+<td>Trimaran</td>
+<td></td>
+</tr>
+<tr>
+<td>Material</td>
+<td>🔶 Fiberglass</td>
+<td>🟩 Aluminum</td>
+<td>🔵 Inflatable fabric</td>
+<td>EPS</td>
+</tr>
+<tr>
+<td>Propulsion</td>
+<td>Electric motor</td>
+<td>🔵 Human power</td>
+<td>🟩 Combustion engine</td>
+<td>🔶 Sail</td>
+</tr>
+<tr>
+<td>Steering</td>
+<td>Pedals</td>
+<td>🟩 Wheel</td>
+<td>🔶 Tiller</td>
+<td>🔵 Paddle</td>
+</tr>
+</tbody>
+</table>
+<p>A candidate design combines one option from each axis-row. I've marked three with symbols:</p>
+<ul>
+<li>🔵 Inflatable tandem kayak: monohull / inflatable fabric / human powered / paddle to steer</li>
+<li>🔶 Fiberglass sailing catamaran: cat / fiberglass / sail / tiller to steer</li>
+<li>🟩 Aluminum motorboat: monohull / aluminum / combustion engine / wheel to steer</li>
+</ul>
+<p>All three are boats you could buy today. The promise of the method is in the cells nobody has marked: an EPS trimaran with an electric motor and pedal steering is just as valid a row. Even this small box holds 3 × 4 × 4 × 4 = 192 combinations.</p>
+<p>My tool builds boxes like this from a design brief. A copilot first interviews me to pin down what I want, then proposes axes and options. I can edit the box directly, or ask the copilot to make changes for me. I tried it on everything from scenario planning to a logo for the Anarresti publishers in <a href="/books/the-dispossessed-by-u-k-le-guin/">Le Guin's <em>The Dispossessed</em></a>. Here I'll stick to one problem: a small electric foiling boat, a sequel to my <a href="https://foil.zone/t/the-efoil-of-theseus-september-2026-update/27155">current efoil project</a>.</p>
+<h1>Move settled choices into the brief</h1>
+<p>The general-purpose box above puts a kayak, a catamaran, and a motorboat into the same space. That's useful early on, when you're still deciding what kind of boat you want. But I'd already decided on an electric foiling monohull. Those choices belong in the brief as constraints, not in the box as axes. My brief was:</p>
+<blockquote>
+<p>Design a cheap car-toppable electric foiling monohull for two that keeps the riders dry.</p>
+</blockquote>
+<p>Material-wise, I lean toward EPS since that's what my efoil is made of, but I'm not sure that's feasible given the additional constraints on this boat design, so I kept this open question as an axis with multiple options.</p>
+<p>That left a more interesting set of narrower questions. How does a hull small enough to carry on a car roof have enough volume to float two people at rest? What happens as the boat lifts onto its foils and settles back down? How do the riders stay dry during that transition? And once we’re back on the beach, what do we do with the foils sticking out of the bottom? Questions like these became the rows of the next box.</p>
+<h1>Turn open design questions into functional axes</h1>
+<p>In a <strong>descriptive box</strong> like the one above, the choices give an object that can easily be pictured. This is handy for comparing boats that already exist.</p>
+<p>For my own boat, I got further by asking what jobs the design had to do. Take main foil geometry. "T-foil or V-foil?" gives two shapes to pick from. "How does the boat regulate its height?" gets at why one might choose one or the other. A surface-piercing V-foil loses submerged area as the boat rises, which reduces lift, but a fully submerged foil has no such self-correction, so it needs something like a surface-following wand to adjust a flap on the foil. Once that axis is rephrased as a job though, we can see other options, like using sensors to measure ride height and orientation and a control system to actuate the same flap.</p>
+<table>
+<thead>
+<tr>
+<th>Job</th>
+<th>Way 1</th>
+<th>Way 2</th>
+<th>Way 3</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Regulate ride height</td>
+<td>Let a surface-piercing V-foil shed lift as it rises</td>
+<td>Use a surface-following wand to move a flap</td>
+<td>Use sensors and an actuator to move a flap</td>
+</tr>
+<tr>
+<td>Support two riders at rest</td>
+<td>Spread buoyancy across a wide, shallow hull</td>
+<td>Use a narrower hull with greater draft</td>
+<td></td>
+</tr>
+<tr>
+<td>Keep spray off the riders</td>
+<td>Deflect spray at the hull with spray rails</td>
+<td>Intercept it with a shield ahead of the seats</td>
+<td>Shelter the riders in an enclosed cockpit</td>
+</tr>
+<tr>
+<td>Get the foils clear for transport</td>
+<td>Swing up against the hull</td>
+<td>Fold into a recess inside the hull</td>
+<td>Detach from the hull</td>
+</tr>
+<tr>
+<td>Keep the hull light enough to easily lift</td>
+<td>EPS foam core</td>
+<td>Inflatable</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>A descriptive box lists parts; a functional box lists jobs. A job invites answers a list of parts never would: nobody would write "sensors and an actuator" on a list of foil shapes. The last row is still really a materials question. I kept it because it's the one I hadn't settled.</p>
+<h1>Keep the box small</h1>
+<p>An early version of my foiling-boat box quickly grew to eleven axes and 5.8 million combinations. I wasn't worried at first. The method has an answer for big boxes: check every pair of options across axes and strike out the ones that can't coexist, so most of the millions fall away. <a href="https://www.swemorph.com/ma.html">Tom Ritchey</a>, who developed a computer-aided version of the method in the 90s, calls this Cross-Consistency Assessment (CCA), and it sounded like exactly the job for my eager interns.</p>
+<p>It didn't work. Take the pair that looked hardest: a V-foil that folds flat inside the hull. A V is wide and deep, and a boat small enough to car-top has little room inside for it. The model called it a tension, not a contradiction, and proposed a fix in the same sentence: "independently folding legs and a shallow longitudinal recess can ease the fit." To be fair, it may be right; I draw that boat below. But that was the pattern. I ran the six pairings in the grids below through four versions of the prompt: twenty-four judgments, no contradictions, and every tension came with its own fix. The same held for every other box I tried over hundreds of CCA comparisons, except for a few pairs that clashed by definition, e.g., a device can't be both stationary and a travelling companion. Nothing got struck out, so 5.8 million stayed 5.8 million.</p>
+<p>So I aim to keep the box small to begin with: at most five axes, ideally fewer. When the copilot wants to add an option to an axis, it also suggests which existing one to retire.</p>
+<p>A small box still holds a thousand boats, more than anyone will read. What it buys me is a box I can take in at a glance, small enough to spot the pairs of axes I actually want to compare.</p>
+<h1>Cross two axes, hold the rest fixed</h1>
+<p>I wanted to compare two things about the boat: how it holds a steady height on the water, and what I do with the main foil back on the beach. I can put those two jobs on a grid. But if I leave the rest of the box open, each square still contains a whole family of possible boats:</p>
+<p><img alt="Same two jobs, other design choices left open" src="boat-ride-height-and-stowage-open.png" /></p>
+<p>The copilot generated these concepts and drew them. Look at the bottom-right square: a stubby runabout and a long, narrow tandem. Both use a wand to regulate ride height, and both have detachable foils. Two boats can agree on everything this grid shows and still be quite different boats.</p>
+<p>Now read across the bottom row. I wanted to compare three ways to stow a foil, but along the way I also acquired a different hull and a bubble canopy. If one boat caught my eye, it was hard to say what I liked about it.</p>
+<p>So I picked one way to do each of the three remaining jobs: a wide, shallow hull supports the riders at rest, spray rails deflect water, and an EPS foam core keeps it light enough to lift. I used the box UI to redraw the illustrations for each cell. Now it's the same boat in every square, and the only differences are the two I wanted to compare:</p>
+<p><img loading="lazy" alt="Same boat in every square" src="boat-ride-height-and-stowage-fixed.png" /></p>
+<p>All three bottom sketches use a wand that skims the surface and adjusts a flap on the foil. On the left, the foil swings up alongside the hull. In the middle, it folds into a recess inside the boat. On the right, you pull it off and carry it separately.</p>
+<p>Now look at the top-middle square. In the first grid it was empty: none of the generated concepts folded a V-foil inside the hull, and it's the pair the model called a tension. Here it fits neatly into the footwell. But it's just a sketch, and the V fits because the copilot drew it small. Real foils can be huge: a V that lifts two people may be wider than the boat. Whether it folds into the footwell, or whether the hinge clears the seats, the box can't say. That's as far as it goes.</p>
+<h1>The design spiral</h1>
+<p>I started out imagining a million eager interns exploring every combination. They couldn't even rule combinations out. Look again at Boyd's briefing: he pulled the skis, motor, handlebars and treads off himself, and only then asked "What do we have?" He called the two steps analysis and synthesis. The model was happy to synthesize. The analysis, deciding which parts and which questions, was left to me.</p>
+<p>Naval architects draw this as a spiral:</p>
+<p><img loading="lazy" alt="Adaptation of Evans's design spiral" src="design-spiral.svg" />
+<em>Adaptation of Evans's design spiral (1959), via <a href="https://naval-architecture.blogspot.com/2014/04/the-design-spiral.html">naval-architecture.blogspot.com</a></em></p>
+<p>The design goes round the same stations again and again: mission, proportions, stability, weight, powering, cost. Each lap pulls the boat apart and puts it back together, tighter and more numerical than the last. A Zwicky box is the outermost lap, early in concept design, where every option is still a sentence. At that resolution everything fits, so the model never found a contradiction. It's not that it was a bad judge; it's that there wasn't enough meat to be judged yet.</p>
+<p>So the box left me with two questions, and I'm working on both.</p>
+<p>The first is about people. The box helped me because I was deep in it. Would it help a model design for someone who never sees the box at all? That's the next experiment.</p>
+<p>The second is about physics. The next lap needs numbers the box can't give: weights, buoyancy, whether that hinge actually clears the seats. I'm working on that in parallel.</p>
+
+        
+      </div>
+      ]]>
+    </content>
+  </entry>
   
   <entry>
     <title>Is Memento Mori Futile?</title>
@@ -3772,40 +3923,6 @@ Furthermore, prioritizing FFEJ students also leads to <strong>less equity for hi
 <p>After these images are generated, I review them. I leave the ones I like untouched and rename the duds, adding a suffix (e.g. <code>carbon-dioxide.jpg</code> becomes <code>carbon-dioxide-1.jpg</code>). After this pass, I run the script again which will ignore existing images unless forced. Now I have a smaller set of images to review and rename. Rinse and repeat. At the end of this iterative process, I have a list of canonical imagery for each invention.</p>
 <p>I'd say that more than half of the card images generated on the first pass are good enough for my bar. Some images end up requiring multiple generations and eventually produce something compelling. Other cards fail completely and require workarounds. In some cases, like <a href="https://invention.cards/morphine">Morphine (1805)</a>, <code>dall-e-3</code> simply refused to generate any image because it violated their policies. Winners don't use drugs!</p>
 <p>In other cases, <code>dall-e-3</code> gets confused by Asimov's terms and generates consistently wonky images. In these rare cases, I took liberties and retitled the card. Though a separture from the original text, the new names are less confusing to both the image generator and to the general public. I renamed <a href="https://invention.cards/black-bodies">Black Bodies (1860)</a> to "Blackbody Radiation" to be able to generate images without a black human body. Similarly, I renamed <a href="https://invention.cards/percussion">Percussion (1761)</a>, to "Medical Percussion" to avoid spurious musical instruments.</p>
-
-        
-      </div>
-      ]]>
-    </content>
-  </entry>
-  
-  <entry>
-    <title>The Blessing of a Skinned Knee by Wendy Mogel</title>
-    <author><name>Boris Smus</name></author>
-    <link href="https://smus.com/books/the-blessing-of-a-skinned-knee-by-wendy-mogel"/>
-    
-    <updated>2024-05-20T09:00:00-00:00</updated>
-    
-    <id>https://smus.com/books/the-blessing-of-a-skinned-knee-by-wendy-mogel</id>
-    <content type="html">
-      <![CDATA[
-      <div>
-        <p>This is a Jewish take on parenting from a former psychologist who became disenchanted with her profession and sought wisdom in the tradition of her ancestors. I found myself nodding along in agreement to many of her ideas, which try to synthesize Jewish concepts with "common sense" parenting. Less charitably, this book can also be seen as a conservative reaction to modern parenting trends. Either way, a better than average parenting book. Thanks to LL for the recommendation.</p>
-<p>Some things I liked:</p>
-<ul>
-<li><strong>A paradox</strong>: parents aren't happy when there is nothing psychologically wrong with her child. If that's the case, then there's nothing to fix and the problem doesn't just go away through some clear intervention.</li>
-<li><strong>A parable</strong>: keep one sheet of paper in each the left and right pockets of your jacket. The left note should say "I am a speck of dust", and the right should say "the world was created for me". Mogel refers to this classic parable from Rabbi Simcha Boonim. This spirit of keeping multiple lenses as well as being able to entertain opposite extremes is such an important skill for parents and a key part of how I want to be in the world.</li>
-<li><strong>An insight into the first commandment</strong> "I am the Lord your God". This isn't a commandment in itself, as it doesn't really entail any action. Despite this, it serves as a preamble to the rest of the ten commandments, adding appropriate gravitas. Similarly, reminding children "I am your father" (but not like Darth Vader) may tautological, but is actually effective.</li>
-<li><strong>Deed over creed</strong> is a great terse summary of the Jewish approach to na'aseh v'nishma (see <a class="wiki" href="https://z3.ca/Jewish_tradition_of_doing_first_and_understanding_later_-_na'aseh_v'nishma">Jewish tradition of doing first and understanding later - na'aseh v'nishma</a>)</li>
-<li><strong>Yetzer Hara</strong>. Humans have a congenital inclination to do evil, but there can be a <a href="https://en.wikipedia.org/wiki/Yetzer_hara#Positive_role_of_the_evil_inclination">positive role to the evil inclination</a>. What is the worst behavior of your child? The attributes that cause it might also lead to their greatest strength. If this "evil inclination" is something that has potential for positivity, perhaps it is a misnomer for chaos? This evokes the D&amp;D concept of chaotic good which separates the simple axis of good and evil into the more complex 2x2. I also wrote a previous note along similar lines (see <a class="wiki" href="https://z3.ca/Embracing_deviance_as_a_value">Embracing deviance as a value</a>).</li>
-<li><strong>Mishegas</strong> — a great Yiddish term for non-clinical craziness.</li>
-</ul>
-<p>What I wanted to debate with the author:</p>
-<ul>
-<li>Mogel claims that children are asked to be generalists in a way that is unreasonable and never again relevant for adult life. My take on this is highly inspired by books like <a href="/books/range-by-david-epstein-audio/">Range - Why Generalists Triumph in a Specialized World by David Epstein</a>, which suggest that generalism in adults is underrated. In "Range", Epstein suggests that children should try a wide variety of activities to increase match quality.</li>
-<li>Mogel observes that many find the word "God" to be awkward to say, and that we ought to get over it. For me, "God" is a weird word to say mainly because it's so closely associated with trite concepts related to Jesus and a simple conception of God as a sort of bearded superman in the sky. Abstract Jewish terms like HaShem (literally "The Name") is a good workaround I think, although HaShem in particular connotes a deep religiosity which I do not possess. Does anyone call it "The Lord"? Sounds formal and creepy but kinda cool. Maybe I should try calling it "The Name"?</li>
-</ul>
-<p>Most importantly, a parenting book should have parenting advice! I left "Skinned Knee" with many promising parenting ideas to incorporate into our life, but I'll spare you those details.</p>
 
         
       </div>
