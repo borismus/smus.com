@@ -1,6 +1,6 @@
 ---
 title: 'Idea Machine: an antidote to LLM fixation'
-posted: Dec 8, 2026
+posted: Dec 10, 2026
 ---
 
 Ask almost any LLM to pick a random number between one and ten, and it'll pick seven. Ask a person the same question and expect a far greater variety of answers: seven is still the top choice, but only about a third will pick it. The models have learned the favorite but lost the spread.
