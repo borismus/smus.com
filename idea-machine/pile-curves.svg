@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="530" viewBox="0 0 1100 530" role="img" aria-labelledby="title desc">
+<title id="title">Good families found as the pile grew, for ten requests</title>
+<desc id="desc">Electric foiling boat: 15 good families, the last new one at idea 800, pile ended at 1088 ideas; Hose sprinkler toy: 34 good families, the last new one at idea 1017, pile ended at 1305 ideas; Portable drum kit: 18 good families, the last new one at idea 765, pile ended at 1053 ideas; Fidget toy: 119 good families, the last new one at idea 3200, pile ended at 3264 ideas; Climbing stick clip: 30 good families, the last new one at idea 1968, pile ended at 2030 ideas; Soil dryness meter: 21 good families, the last new one at idea 2014, pile ended at 2237 ideas; Energy-to-heat demo: 10 good families, the last new one at idea 320, pile ended at 608 ideas; Book highlighter: 8 good families, the last new one at idea 320, pile ended at 608 ideas; Hairbrush: 10 good families, the last new one at idea 926, pile ended at 1244 ideas; Desk posture reminder: 11 good families, the last new one at idea 927, pile ended at 1215 ideas.</desc>
+<style>
+  text { font-family: Helvetica, Arial, sans-serif; fill: #182f36; }
+  .head { font-size: 22px; font-weight: bold; }
+  .panel { font-size: 14.5px; font-weight: bold; }
+  .tick { font-size: 12px; fill: #53686e; }
+  .val { font-size: 13px; font-weight: bold; }
+</style>
+<rect width="1100" height="508" fill="#f3f6f4"/>
+<text class="head" x="20.0" y="40.0" text-anchor="start">Good families found as the pile grew</text>
+<text class="tick" x="20.0" y="60.0" text-anchor="start">Each panel is one brief. The dot is the last new family; paused piles were still finding them.</text>
+<text class="panel" x="20.0" y="88.0" text-anchor="start">Electric foiling boat</text>
+<path d="M20.0 240.0H211.2" stroke="#c8d4d4" stroke-width="1.2"/>
+<path d="M20.0 120.0H211.2" stroke="#c8d4d4" stroke-width="1" stroke-dasharray="2 3"/>
+<path d="M20.0 240.0L42.5 200.0L59.4 200.0L76.2 176.0L93.1 152.0L110.0 136.0L126.8 136.0L143.7 136.0L160.6 120.0" fill="none" stroke="#182f36" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M160.6 120.0H211.2" stroke="#9aaeb2" stroke-width="2.2" stroke-dasharray="4 3"/>
+<circle cx="160.6" cy="120.0" r="4" fill="#182f36" stroke="#f3f6f4" stroke-width="1.5"/>
+<text class="val" x="154.6" y="112.0" text-anchor="end">15</text>
+<text class="tick" x="20.0" y="257.0" text-anchor="start">0</text>
+<text class="tick" x="211.2" y="257.0" text-anchor="end">stop at 1,088 ideas</text>
+<text class="panel" x="237.2" y="88.0" text-anchor="start">Hose sprinkler toy</text>
+<path d="M237.2 240.0H428.4" stroke="#c8d4d4" stroke-width="1.2"/>
+<path d="M237.2 120.0H428.4" stroke="#c8d4d4" stroke-width="1" stroke-dasharray="2 3"/>
+<path d="M237.2 240.0L256.0 183.5L270.0 180.0L284.1 180.0L298.1 148.2L312.2 148.2L329.9 141.2L344.0 141.2L358.1 141.2L372.1 127.1L386.2 120.0" fill="none" stroke="#182f36" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M386.2 120.0H428.4" stroke="#9aaeb2" stroke-width="2.2" stroke-dasharray="4 3"/>
+<circle cx="386.2" cy="120.0" r="4" fill="#182f36" stroke="#f3f6f4" stroke-width="1.5"/>
+<text class="val" x="380.2" y="112.0" text-anchor="end">34</text>
+<text class="tick" x="237.2" y="257.0" text-anchor="start">0</text>
+<text class="tick" x="428.4" y="257.0" text-anchor="end">stop at 1,305 ideas</text>
+<text class="panel" x="454.4" y="88.0" text-anchor="start">Portable drum kit</text>
+<path d="M454.4 240.0H645.6" stroke="#c8d4d4" stroke-width="1.2"/>
+<path d="M454.4 120.0H645.6" stroke="#c8d4d4" stroke-width="1" stroke-dasharray="2 3"/>
+<path d="M454.4 240.0L477.6 160.0L500.7 153.3L523.6 140.0L541.0 140.0L558.4 133.3L575.9 126.7L593.3 120.0" fill="none" stroke="#182f36" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M593.3 120.0H645.6" stroke="#9aaeb2" stroke-width="2.2" stroke-dasharray="4 3"/>
+<circle cx="593.3" cy="120.0" r="4" fill="#182f36" stroke="#f3f6f4" stroke-width="1.5"/>
+<text class="val" x="587.3" y="112.0" text-anchor="end">18</text>
+<text class="tick" x="454.4" y="257.0" text-anchor="start">0</text>
+<text class="tick" x="645.6" y="257.0" text-anchor="end">stop at 1,053 ideas</text>
+<text class="panel" x="671.6" y="88.0" text-anchor="start">Fidget toy</text>
+<path d="M671.6 240.0H862.8" stroke="#c8d4d4" stroke-width="1.2"/>
+<path d="M671.6 120.0H862.8" stroke="#c8d4d4" stroke-width="1" stroke-dasharray="2 3"/>
+<path d="M671.6 240.0L679.1 216.8L684.7 213.8L690.3 203.7L696.0 202.7L701.6 195.6L707.2 192.6L712.8 191.6L718.5 184.5L724.1 181.5L729.7 173.4L735.3 169.4L741.0 168.4L746.6 165.4L752.2 165.4L757.8 164.4L763.5 164.4L769.1 163.4L774.7 158.3L780.3 158.3L785.9 157.3L791.6 156.3L797.2 156.3L802.8 155.3L808.4 153.3L814.1 152.3L819.7 151.3L825.3 150.3L830.9 148.2L836.6 146.2L842.2 144.2L847.8 144.2L853.4 122.0L859.1 120.0" fill="none" stroke="#182f36" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M859.1 120.0H862.8" stroke="#9aaeb2" stroke-width="2.2" stroke-dasharray="4 3"/>
+<circle cx="859.1" cy="120.0" r="4" fill="#182f36" stroke="#f3f6f4" stroke-width="1.5"/>
+<text class="val" x="853.1" y="112.0" text-anchor="end">119</text>
+<text class="tick" x="671.6" y="257.0" text-anchor="start">0</text>
+<text class="tick" x="862.8" y="257.0" text-anchor="end">paused at 3,264 ideas</text>
+<text class="panel" x="888.8" y="88.0" text-anchor="start">Climbing stick clip</text>
+<path d="M888.8 240.0H1080.0" stroke="#c8d4d4" stroke-width="1.2"/>
+<path d="M888.8 120.0H1080.0" stroke="#c8d4d4" stroke-width="1" stroke-dasharray="2 3"/>
+<path d="M888.8 240.0L900.9 232.0L909.9 220.0L918.9 212.0L930.6 196.0L939.7 196.0L951.4 192.0L960.5 176.0L972.0 176.0L981.0 164.0L990.1 152.0L999.1 144.0L1008.1 144.0L1017.2 144.0L1026.2 136.0L1035.3 136.0L1044.3 136.0L1053.3 128.0L1065.1 128.0L1074.2 120.0" fill="none" stroke="#182f36" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M1074.2 120.0H1080.0" stroke="#9aaeb2" stroke-width="2.2" stroke-dasharray="4 3"/>
+<circle cx="1074.2" cy="120.0" r="4" fill="#182f36" stroke="#f3f6f4" stroke-width="1.5"/>
+<text class="val" x="1068.2" y="112.0" text-anchor="end">30</text>
+<text class="tick" x="888.8" y="257.0" text-anchor="start">0</text>
+<text class="tick" x="1080.0" y="257.0" text-anchor="end">paused at 2,030 ideas</text>
+<text class="panel" x="20.0" y="292.0" text-anchor="start">Soil dryness meter</text>
+<path d="M20.0 444.0H211.2" stroke="#c8d4d4" stroke-width="1.2"/>
+<path d="M20.0 324.0H211.2" stroke="#c8d4d4" stroke-width="1" stroke-dasharray="2 3"/>
+<path d="M20.0 444.0L30.9 409.7L39.1 409.7L47.4 409.7L55.6 404.0L63.8 404.0L74.6 398.3L82.8 386.9L91.0 381.1L99.2 381.1L107.4 381.1L118.3 375.4L126.5 369.7L134.7 369.7L142.9 364.0L151.1 364.0L159.3 364.0L167.5 358.3L175.7 346.9L183.9 335.4L192.1 324.0" fill="none" stroke="#182f36" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M192.1 324.0H211.2" stroke="#9aaeb2" stroke-width="2.2" stroke-dasharray="4 3"/>
+<circle cx="192.1" cy="324.0" r="4" fill="#182f36" stroke="#f3f6f4" stroke-width="1.5"/>
+<text class="val" x="186.1" y="316.0" text-anchor="end">21</text>
+<text class="tick" x="20.0" y="461.0" text-anchor="start">0</text>
+<text class="tick" x="211.2" y="461.0" text-anchor="end">stop at 2,237 ideas</text>
+<text class="panel" x="237.2" y="292.0" text-anchor="start">Energy-to-heat demo</text>
+<path d="M237.2 444.0H428.4" stroke="#c8d4d4" stroke-width="1.2"/>
+<path d="M237.2 324.0H428.4" stroke="#c8d4d4" stroke-width="1" stroke-dasharray="2 3"/>
+<path d="M237.2 444.0L277.5 348.0L307.6 348.0L337.8 324.0" fill="none" stroke="#182f36" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M337.8 324.0H428.4" stroke="#9aaeb2" stroke-width="2.2" stroke-dasharray="4 3"/>
+<circle cx="337.8" cy="324.0" r="4" fill="#182f36" stroke="#f3f6f4" stroke-width="1.5"/>
+<text class="val" x="337.8" y="316.0" text-anchor="middle">10</text>
+<text class="tick" x="237.2" y="461.0" text-anchor="start">0</text>
+<text class="tick" x="428.4" y="461.0" text-anchor="end">stop at 608 ideas</text>
+<text class="panel" x="454.4" y="292.0" text-anchor="start">Book highlighter</text>
+<path d="M454.4 444.0H645.6" stroke="#c8d4d4" stroke-width="1.2"/>
+<path d="M454.4 324.0H645.6" stroke="#c8d4d4" stroke-width="1" stroke-dasharray="2 3"/>
+<path d="M454.4 444.0L494.7 339.0L524.8 339.0L555.0 324.0" fill="none" stroke="#182f36" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M555.0 324.0H645.6" stroke="#9aaeb2" stroke-width="2.2" stroke-dasharray="4 3"/>
+<circle cx="555.0" cy="324.0" r="4" fill="#182f36" stroke="#f3f6f4" stroke-width="1.5"/>
+<text class="val" x="555.0" y="316.0" text-anchor="middle">8</text>
+<text class="tick" x="454.4" y="461.0" text-anchor="start">0</text>
+<text class="tick" x="645.6" y="461.0" text-anchor="end">stop at 608 ideas</text>
+<text class="panel" x="671.6" y="292.0" text-anchor="start">Hairbrush</text>
+<path d="M671.6 444.0H862.8" stroke="#c8d4d4" stroke-width="1.2"/>
+<path d="M671.6 324.0H862.8" stroke="#c8d4d4" stroke-width="1" stroke-dasharray="2 3"/>
+<path d="M671.6 444.0L691.1 384.0L705.9 384.0L720.6 348.0L735.4 348.0L750.1 348.0L764.9 336.0L779.6 336.0L794.4 336.0L813.9 324.0" fill="none" stroke="#182f36" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M813.9 324.0H862.8" stroke="#9aaeb2" stroke-width="2.2" stroke-dasharray="4 3"/>
+<circle cx="813.9" cy="324.0" r="4" fill="#182f36" stroke="#f3f6f4" stroke-width="1.5"/>
+<text class="val" x="807.9" y="316.0" text-anchor="end">10</text>
+<text class="tick" x="671.6" y="461.0" text-anchor="start">0</text>
+<text class="tick" x="862.8" y="461.0" text-anchor="end">stop at 1,244 ideas</text>
+<text class="panel" x="888.8" y="292.0" text-anchor="start">Desk posture reminder</text>
+<path d="M888.8 444.0H1080.0" stroke="#c8d4d4" stroke-width="1.2"/>
+<path d="M888.8 324.0H1080.0" stroke="#c8d4d4" stroke-width="1" stroke-dasharray="2 3"/>
+<path d="M888.8 444.0L908.9 389.5L924.1 378.5L939.2 367.6L954.3 356.7L969.4 356.7L984.5 334.9L999.6 334.9L1014.7 334.9L1034.7 324.0" fill="none" stroke="#182f36" stroke-width="2.2" stroke-linejoin="round"/>
+<path d="M1034.7 324.0H1080.0" stroke="#9aaeb2" stroke-width="2.2" stroke-dasharray="4 3"/>
+<circle cx="1034.7" cy="324.0" r="4" fill="#182f36" stroke="#f3f6f4" stroke-width="1.5"/>
+<text class="val" x="1028.7" y="316.0" text-anchor="end">11</text>
+<text class="tick" x="888.8" y="461.0" text-anchor="start">0</text>
+<text class="tick" x="1080.0" y="461.0" text-anchor="end">stop at 1,215 ideas</text>
+<path d="M20 486h24" stroke="#182f36" stroke-width="2.2"/><circle cx="44" cy="486" r="4" fill="#182f36"/>
+<text class="tick" x="54.0" y="490.0" text-anchor="start">new good families, up to the last one</text>
+<path d="M330 486h24" stroke="#9aaeb2" stroke-width="2.2" stroke-dasharray="4 3"/>
+<text class="tick" x="362.0" y="490.0" text-anchor="start">no new good family</text>
+<g id="post-mark"><rect x="0" y="508" width="1100" height="22" fill="#f3f6f4"/><text x="1086" y="522" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#8a9a9e">smus.com/idea-machine</text></g>
+</svg>

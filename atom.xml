@@ -5,8 +5,119 @@
   <title>Boris Smus</title>
   <link href="https://smus.com/atom.xml" rel="self"/>
   <link href="https://smus.com"/>
-  <updated>2026-11-28T23:29:03-00:00</updated>
+  <updated>2026-12-09T23:28:52-00:00</updated>
   <id>https://smus.com/atom.xml</id>
+  
+  <entry>
+    <title>Idea Machine: an antidote to LLM fixation</title>
+    <author><name>Boris Smus</name></author>
+    <link href="https://smus.com/idea-machine"/>
+    
+    <updated>2026-12-08T09:00:00-00:00</updated>
+    
+    <id>https://smus.com/idea-machine</id>
+    <content type="html">
+      <![CDATA[
+      <div>
+        <p>Ask almost any LLM to pick a random number between one and ten, and it'll pick seven. Ask a person the same question and expect a far greater variety of answers: seven is still the top choice, but only about a third will pick it. The models have learned the favorite but lost the spread.</p>
+<p>When we design something, our first ideas tend to stick. Designers call this fixation, and it has been studied since <a href="https://doi.org/10.1016/0142-694X(91)90003-F">at least 1991</a>. An LLM <a href="https://luminate-research.github.io/">could be a cure</a> for this problem, but LLMs <a href="https://arxiv.org/abs/2602.20408">"exhibit fixation just as humans do"</a>! Asked for inventions over and over, a model keeps returning to the same few families of ideas even when told to explore elsewhere.</p>
+<p>So I built the Idea Machine, a pipeline that takes in a brief for a physical invention and uses it to repeatedly generate new ideas until the model's favorites are used up, then steers the model away from them to increase diversity. Steering with three distinct strategies found up to four times as many new good families as continuing to ask for more.</p>
+<video src="/idea-machine/idea-machine-replay.mp4" poster="idea-machine-replay-poster.jpg" autoplay muted loop playsinline controls></video>
+
+<!--more-->
+
+<h1>A short quiz before reading on</h1>
+<p>Before I explain how the Idea Machine works, a favor, dear reader: please do a short quiz!</p>
+<p>One participant wanted a portable electric drum kit he could play outdoors. I'll show you twelve concepts the Idea Machine generated for this brief, picked at random from different stages of the process. Put yourself in this drummer's shoes and choose the three you'd most want, and if you like, the three you'd want the least. Then I'll show you where each one came from. It takes about a minute, and it's anonymous.</p>
+<p><a href="https://borismus.github.io/idea-machine/quiz/">Pick yours →</a></p>
+<p>It works best if you pick before reading on. Thanks in advance!</p>
+<h1>Illustrating LLM fixation</h1>
+<p>For each brief, I asked Claude for inventions eight at a time, hundreds of times over, and had Codex sort them into families of related ideas (more on how below). I call each brief's growing collection of ideas its idea pile. Each prompt also listed the titles of 24 randomly selected earlier ideas and asked for something different to increase diversity. A handful of families still took over almost every pile: in five of the eight briefs that finished, half of all ideas landed in just two to four families:</p>
+<p><img alt="The model's favorite families" src="favorite-families.svg" />
+<em>Half of each pile's ideas land in just a few favorite families.</em></p>
+<p>The Idea Machine takes this tendency to generate favorites as given. It lets the model use them up, names them as families, and then asks for something outside them.</p>
+<h1>How the Idea Machine works</h1>
+<p>I ran the Idea Machine on ten physical invention briefs, half of which came from friends. Two briefs never reached diminishing returns: a generic fidget toy and a climbing stick clip were still finding new families when I paused them at 3000+ and 2000+ ideas respectively, so the results below cover the other eight. Most of the examples that follow come from a hose-powered sprinkler toy, a brief I wrote with my kids.</p>
+<p><img loading="lazy" alt="Six families of hose sprinkler toys" src="pile-examples.png" />
+<em>Six families of hose sprinkler toys.</em></p>
+<p>Here's an overview of the whole process:</p>
+<p><img loading="lazy" alt="How the idea pile works, and the three strategies and the control that keep going after it stops" src="idea-pile-process.svg" />
+<em>Claude proposes eight ideas at a time. Codex judges each one and files it into a family, and every so often names new families for the ideas that fit none. When 200 ideas in a row bring no new good family, the pile stops, and three strategies and a control try to keep going from there.</em></p>
+<p>The video at the top is this process running on the hose toy, replayed from its logs. It starts with the real products the research found, then shows Claude's ideas arriving eight at a time with Codex's verdict on each, families forming as Codex sorts them, and the count of families flattening out until the pile stops and the strategies take over. The <a href="https://borismus.github.io/idea-machine/viewer/">replay viewer</a> does the same for every brief, at your own pace. You can step through a run, open any family, and read any idea next to its picture and Codex's verdict.</p>
+<h2>Codex judges what Claude proposes</h2>
+<p>What constitutes different-but-good? An idea is good if it fits the brief, is feasible, and is novel. Codex judges what Claude proposes, so no model grades its own work. Here are the judging criteria:</p>
+<ol>
+<li><em>Asked-for</em>: does it do what was asked? Whole, part, or off.</li>
+<li><em>Works</em>: could it be built, and would it work? Yes, doubtful, or no.</li>
+<li><em>Novel</em>: is it unlike every real product the research found? Novel, a variant, or the same.</li>
+<li><em>Quality</em>, 1–5: a judgment score to rank only those ideas that pass the first three criteria.</li>
+</ol>
+<h2>Ideas sort into families</h2>
+<p>After 100 ideas, Codex writes a rule for what makes two ideas different families, and names the first families based on this rule. For the hose-powered sprinkler toy, the rule grouped toys by "primary operating arrangement: the essential way the child carries, controls or uses the toy, and the main motion-and-water cycle that creates the play experience".</p>
+<p>Every 100 new ideas, Codex files each one into an existing family by number, 30 at a time. If no definition truly fits, or the model is unsure, it files the idea under 0 ("none"). When 20 or more ideas are sitting in "none", Codex names new families for them that don't repeat or overlap the existing ones.</p>
+<h2>The pile stops when new families stop being generated</h2>
+<p>After 200 ideas in a row bring no new good family (a family with at least one good idea in it), we stop. This is a point of diminishing returns; the model is circling its favorites.</p>
+<p><img loading="lazy" alt="Good families found as the pile grew for all ten briefs" src="pile-curves.svg" />
+<em>Good families found as the pile grew for all ten briefs. The dot is the last new good family. For eight of them, at least 200 more ideas brought nothing new, and generation stopped; the fidget toy and the stick clip were still finding good families when I paused them.</em></p>
+<p>Two briefs show the extremes of the range. "A 3D-printable fidget toy" continued to generate new good families after 3000+ ideas, so I paused it before it reached our point of diminishing returns. On the other extreme, I asked for a way to "highlight and annotate a physical book as I read", and the pile found its last new family at idea 320.</p>
+<p>Families that turned up late were more novel, but worse on everything else.</p>
+<p><img loading="lazy" alt="How the judge rated families by when they first appeared in the pile, across all eight briefs" src="judge-by-order.svg" />
+<em>How the judge rated families by when they first appeared in the pile, across all eight briefs. Late families are more novel, but fit the request less often and score lower on quality.</em></p>
+<h2>A grid of what × how</h2>
+<p>When the pile stops, Codex also lays its ideas out on a grid with two fixed axes: what kind of thing it is × how it works. Every idea in the pile gets a <em>what</em> and a <em>how</em>. The first grid is huge and sparse, so we merge similar rows and columns until it's small enough that there are productive-looking gaps inside it:</p>
+<p><img loading="lazy" alt="The hose sprinkler's grid" src="grid-compress.svg" />
+<em>The hose sprinkler's grid. As first sorted, it's 250 ways of working by 199 kinds of thing, and only 659 of its 49,750 cells hold an idea. After merging similar rows and columns, it's 13 by 13, and 119 of its 169 cells hold ideas.</em></p>
+<p>A gap is a combination of <em>what</em> and <em>how</em> that no idea has tried yet, and where no real product sits. The sprinkler's grid has 35 gaps among its 169 cells, a tractable search space.</p>
+<h1>Three ways to steer</h1>
+<p>After the pile stops, how do you get a fixated model past its favorites? The pipeline runs three strategies and compares them against a control, <strong>More of the same</strong>, which just carries on as before. Each strategy, and the control, gets the same Claude budget. (Building the grid and the family list cost extra tokens, which aren't included in this comparison.) The three strategies are:</p>
+<ol>
+<li><strong>Fill the gaps</strong>: pick a random gap in the grid and ask for ideas that fit inside it. This borrows from <a href="https://arxiv.org/abs/1504.04909">MAP-Elites (Mouret &amp; Clune)</a>, which keeps the best solution in each cell of a grid of behaviors.</li>
+<li><strong>Novelty cells</strong>: tell the model which cells already have good ideas, and ask for something outside those cells.</li>
+<li><strong>Novelty families</strong>: tell the model the families found so far, and ask for ideas that don't belong in one of them. The control shows only 24 random titles from the pile, about half of them from the favorite families. This shows every family, with its description.</li>
+</ol>
+<p>As an example, <em>Fill the gaps</em> was aimed at the gap between <em>Track and maze playsets</em> (what) and <em>Elastic storage and recoil</em> (how), and came back with this Wind-Up Water Wheel Drag Strip:</p>
+<p><img loading="lazy" alt="Wind-Up Water Wheel Drag Strip: a hose-driven water wheel winds up a launcher that sends a toy car under spray arches" src="example-windup-water-wheel-strip.png" />
+<em>Directionally useful, but note the Escherian gears.</em></p>
+<p><em>Novelty cells</em> and <em>Novelty families</em> are forms of <a href="https://www.cs.ucf.edu/eplex/papers/lehman_ecj11.pdf">novelty search (Lehman &amp; Stanley)</a>, which rewards novelty over goal maximization. The former uses the grid as its measure of difference, while the latter uses the families.</p>
+<p>All of these methods are adjacent to Quality-Diversity search, which looks for a collection of answers that are good and varied rather than one best answer. A relative of the Idea Machine is <a href="https://qdaif.github.io/">QDAIF</a>, where a language model generates candidates, and then judges them on the basis of 1) how good each one is and 2) where it sits on fixed axes, trying to maximize spread across the space.</p>
+<h2>Sorting everything again, blind</h2>
+<p>Once the strategies and the control spend their budgets, the pipeline sorts everything again from scratch: the good ideas from the pile and from everything made after the stop, all shuffled together using a fresh rule for what makes two families different. The sorter doesn't know where any ideas came from, and this process creates a different set of families from the original one. It gives us an honest comparison of each method of generating ideas: the original pile, the control, and each of the strategies.</p>
+<h1>Steering finds more new families than asking again</h1>
+<p>Asking for <em>More of the same</em> (the control) found 10 new families across eight briefs. <em>Novelty cells</em> did about the same (13); <em>Fill the gaps</em> found 29 and <em>Novelty families</em> 43.</p>
+<p><img loading="lazy" alt="New families found after diminishing returns by each strategy and the control, with the same Claude budget for each of the eight briefs" src="results-new-families.svg" />
+<em>New families found after diminishing returns by each strategy and the control, with the same Claude budget for each of the eight briefs. No single strategy wins every brief.</em></p>
+<p><img loading="lazy" alt="Every idea made after the stop, judged together without the judge knowing which strategy made which, across all eight briefs" src="judge-by-arm.svg" />
+<em>Every idea made after the stop, judged together without the judge knowing which strategy made which, across all eight briefs. <strong>Novelty families</strong> made the most novel ideas, and the ones that least often fit the request or work. <strong>More of the same</strong> scores best on everything except Novelty.</em></p>
+<p>Which strategy wins depends on how you count. Counted on the grid, <em>Fill the gaps</em> put good ideas in 92 new cells across eight briefs, <em>Novelty cells</em> 50, <em>More of the same</em> 15 and <em>Novelty families</em> 7. Counted on families, <em>Novelty families</em> jumps from last to first. <em>Novelty families</em> strayed furthest from the favorites, but its ideas fit the brief and worked less often.</p>
+<p>Importantly, the strategies and the control each found <em>different</em> new families. Of the 83 new families across all eight briefs, only 11 were found by more than one of them, and most (54) hold a single idea, which suggests we're exploring the long tail of this idea space. Each strategy is like a lens that brings a different part of that space into view. If you have the opportunity, run several.</p>
+<h1>What's next</h1>
+<p><strong>Better axes.</strong> I fixed the grid's two axes in advance: how it works × what kind of thing it is. For the sprinkler toy, ideas spread over most of the grid. For the drum kit, 95% of ideas worked the same way (a sensor detects the hit), so the grid was effectively one row, and its gaps were all about mechanism. The fix is to choose the axes from the pile, the way families are dynamically chosen: pick the two that spread the ideas most evenly.</p>
+<p><strong>Fit the method to the brief.</strong> The fidget toy's brief was so open that we never reached diminishing returns, while the book highlighter was perhaps too narrow. Would a more robust up-front calibration interview with the brief provider be able to help here?</p>
+<p><strong>More briefs.</strong> If there's something you wish existed and can't buy, <a href="mailto:boris@smus.com">email me</a> an invention brief. If it's interesting, I'll run it on my spare tokens and share what the machine finds.</p>
+<p><strong>More descriptive titles.</strong> Every prompt in the pile listed the titles of 24 earlier ideas and asked for something different. In a side test, that reminder worked when the titles said how each idea works: for the soil dryness meter ("Heat-Pulse Twin Needle", "Gauge Tensiometer Stake"), it cut the share of new ideas landing in the five favorite families from 83% to 36%. For the hose toy it barely helped (59% to 53%), because its titles named a costume. "Snapping Crocodile Log" and "Hose-Powered Drummer Frog" are the same kind of toy, a figure staked to the lawn that moves a jointed part while it sprays, so asking for something different got another character doing the same thing. Describing each idea in a line fixed it (30%). The next version should ask for a descriptive title for every idea, whatever the brief.</p>
+<p><strong>Grounding.</strong> I chose physical inventions on purpose, because they can eventually be checked against the real world in a way that a slogan or an app idea can't. For now, everything here is still in concept space: each idea is a paragraph and a picture, and the judge's "would it work?" is an educated guess (see the Escherian gears). But every idea already lists the parts you'd print and the parts you'd buy. The next step is to check the most promising ones in simulation, and then actually print a few.</p>
+<h1>Wrapping up</h1>
+<p>Back to the LLM's affinity for seven. The Idea Machine can dig up the threes and the nines. Whether anyone wants them is a different question, and one Codex can't answer, hence the quiz. Do people want what the model thinks of first, or the stragglers?</p>
+<p>My guess is that readers will prefer the early families most and the after-the-stop families least. I'm also slightly concerned that y'all aren't that into portable drum kits. But anyway, if you haven't yet, <a href="https://borismus.github.io/idea-machine/quiz/">take the quiz</a>. I'll update this post with a first look at 10 responses and, if we get there, a meatier one at 50.</p>
+<p>If you want to look at a whole pile, every idea, family and strategy for all eight briefs is in the <a href="https://borismus.github.io/idea-machine/viewer/">replay viewer</a>.</p>
+<script>
+(function () {
+  // Pass on where the reader came from to the quiz links: ?src= on the post's URL if given, else the referring site.
+  var p = new URLSearchParams(location.search).get('src'), r = '';
+  try { r = document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, '') : ''; } catch (e) {}
+  if (r === location.hostname) r = '';
+  var src = (p || r || 'smus.com').toLowerCase().replace(/[^a-z0-9._-]/g, '').slice(0, 60);
+  document.querySelectorAll('a[href*="idea-machine/quiz"]').forEach(function (a) {
+    var u = new URL(a.href); u.searchParams.set('src', src); a.href = u.href;
+  });
+})();
+</script>
+
+        
+      </div>
+      ]]>
+    </content>
+  </entry>
   
   <entry>
     <title>Everything fits in a Zwicky box</title>
@@ -135,14 +246,14 @@
 <p>So I aim to keep the box small to begin with: at most five axes, ideally fewer. When the copilot wants to add an option to an axis, it also suggests which existing one to retire.</p>
 <p>A small box still holds a thousand boats, more than anyone will read. What it buys me is a box I can take in at a glance, small enough to spot the pairs of axes I actually want to compare.</p>
 <h1>Cross two axes, hold the rest fixed</h1>
-<p>I wanted to compare two things about the boat: how it holds a steady height on the water, and what I do with the main foil back on the beach. I can put those two jobs on a grid. But if I leave the rest of the box open, each square still contains a whole family of possible boats:</p>
+<p>I wanted to compare two things about the boat: how it holds a steady height on the water, and what I do with the main foil back on the beach. I can put those two jobs on a grid. But if I leave the rest of the box open, each cell still contains a whole family of possible boats:</p>
 <p><img alt="Same two jobs, other design choices left open" src="boat-ride-height-and-stowage-open.png" /></p>
-<p>The copilot generated these concepts and drew them. Look at the bottom-right square: a stubby runabout and a long, narrow tandem. Both use a wand to regulate ride height, and both have detachable foils. Two boats can agree on everything this grid shows and still be quite different boats.</p>
+<p>The copilot generated these concepts and drew them. Look at the bottom-right cell: a stubby runabout and a long, narrow tandem. Both use a wand to regulate ride height, and both have detachable foils. Two boats can agree on everything this grid shows and still be quite different boats.</p>
 <p>Now read across the bottom row. I wanted to compare three ways to stow a foil, but along the way I also acquired a different hull and a bubble canopy. If one boat caught my eye, it was hard to say what I liked about it.</p>
-<p>So I picked one way to do each of the three remaining jobs: a wide, shallow hull supports the riders at rest, spray rails deflect water, and an EPS foam core keeps it light enough to lift. I used the box UI to redraw the illustrations for each cell. Now it's the same boat in every square, and the only differences are the two I wanted to compare:</p>
-<p><img loading="lazy" alt="Same boat in every square" src="boat-ride-height-and-stowage-fixed.png" /></p>
+<p>So I picked one way to do each of the three remaining jobs: a wide, shallow hull supports the riders at rest, spray rails deflect water, and an EPS foam core keeps it light enough to lift. I used the box UI to redraw the illustrations for each cell. Now it's the same boat in every cell, and the only differences are the two I wanted to compare:</p>
+<p><img loading="lazy" alt="Same boat in every cell" src="boat-ride-height-and-stowage-fixed.png" /></p>
 <p>All three bottom sketches use a wand that skims the surface and adjusts a flap on the foil. On the left, the foil swings up alongside the hull. In the middle, it folds into a recess inside the boat. On the right, you pull it off and carry it separately.</p>
-<p>Now look at the top-middle square. In the first grid it was empty: none of the generated concepts folded a V-foil inside the hull, and it's the pair the model called a tension. Here it fits neatly into the footwell. But it's just a sketch, and the V fits because the copilot drew it small. Real foils can be huge: a V that lifts two people may be wider than the boat. Whether it folds into the footwell, or whether the hinge clears the seats, the box can't say. That's as far as it goes.</p>
+<p>Now look at the top-middle cell. In the first grid it was empty: none of the generated concepts folded a V-foil inside the hull, and it's the pair the model called a tension. Here it fits neatly into the footwell. But it's just a sketch, and the V fits because the copilot drew it small. Real foils can be huge: a V that lifts two people may be wider than the boat. Whether it folds into the footwell, or whether the hinge clears the seats, the box can't say. That's as far as it goes.</p>
 <h1>The design spiral</h1>
 <p>I started out imagining a million eager interns exploring every combination. They couldn't even rule combinations out. Look again at Boyd's briefing: he pulled the skis, motor, handlebars and treads off himself, and only then asked "What do we have?" He called the two steps analysis and synthesis. The model was happy to synthesize. The analysis, deciding which parts and which questions, was left to me.</p>
 <p>Naval architects draw this as a spiral:</p>
@@ -3812,117 +3923,6 @@ Furthermore, prioritizing FFEJ students also leads to <strong>less equity for hi
 <li>Why would we expect higher beings to be merciful to us if we treat lower beings the way that we do?</li>
 <li>Are art and our general sense of aesthetics drived from our over-active sense of the mundane questions of say what makes a good habitat?</li>
 </ul>
-
-        
-      </div>
-      ]]>
-    </content>
-  </entry>
-  
-  <entry>
-    <title>Invention Cards enhanced by AI</title>
-    <author><name>Boris Smus</name></author>
-    <link href="https://smus.com/invention-cards-ai"/>
-    
-    <updated>2024-05-30T09:00:00-00:00</updated>
-    
-    <id>https://smus.com/invention-cards-ai</id>
-    <content type="html">
-      <![CDATA[
-      <div>
-        <p>I used GPT4's multimodal features to accelerate and improve my recently rebooted <a href="/visual-chronology-science-discovery-v2/">Visual Chronology of Science &amp; Discovery</a> project now hosted at <a href="https://invention.cards">https://invention.cards</a>. First I used image-to-text models to extract and structure content from pages of Asimov's encyclopedia for <strong>accelerated data entry</strong>. Then I used text-to-image models to generate <strong>visually consistent imagery</strong> for each invention and discovery card. This post describes both workflows and my findings. Relevant source code is available in my <a href="https://github.com/borismus/asimov-gpt">asimov-gpt repository</a>.</p>
-<!--more-->
-
-<h1>Accelerated data entry</h1>
-<p>Invention Cards is based on Asimov's encyclopedia, which is laid out like a newspaper: multiple sections of multi-column text:</p>
-<p><img alt="Areas of interest over two pages in Asimov's encyclopedia" src="asimov-example-pages.jpg" /></p>
-<p>The "In Addition" sections are interesting but do not directly map to a card in my chronology so should be skipped. The bi-fold above has four relevant sections which I've numbered in the image:</p>
-<ol>
-<li>Age of the Sun</li>
-<li>Glider</li>
-<li>Kerosine</li>
-<li>Cholera</li>
-</ol>
-<p>My initial idea was to completely transcribe the text using OCR, and then run an NLP extraction task on the extracted text. As I <a href="/visual-chronology-science-discovery/">wrote before</a>, off-the-shelf OCR solutions don't work well for digitizing this sort of layout. Inevitably the flow of text gets mangled, and manual intervention is required.</p>
-<p>Experimenting with the current crop of multimodal AI models, I was pleasantly surprised that I could skip the explicit OCR step and jump straight to extraction. <code>gpt-4o</code>  happily follows detailed instructions given images of pages in the encyclopedia, extracting structured JSON for each heading on the page. Here's how my system works.</p>
-<p>First I extract a page of interest from the 755-page PDF using the pypdf library. I send the page image to the OpenAI API along with the following prompt. I ironed out some kinks through trial and error:</p>
-<blockquote>
-<p>Summarize the inventions or discoveries on the following page. Please ignore sections entitled "In Addition".</p>
-<p>Provide the following information for each invention or discovery. Output should be described as an array of JSON objects with the following keys:</p>
-<ul>
-<li>title: one to three words describing the invention or discovery.</li>
-<li>year: the year the invention or discovery was made.</li>
-<li>description: full description of the invention or discovery as close to the text as possible.</li>
-<li>summary: two sentence summary without mentioning people or dates, focusing on what the invention or discovery is and does, and its impact.</li>
-<li>description: full description of the invention or discovery.</li>
-<li>inventor: full name of the inventor or discoverer.</li>
-<li>location: in which country was the invention or discovery made? In the case of Great Britain or the United Kingdom, use "England".</li>
-<li>field: (one of Math, Science, Culture, War, General, Design, Geography, Space). Sub-fields can be indicated with a colon (e.g. "Science: Physics or Science: Biology")</li>
-<li>related: one or more related previous invention or discovery, separated by commas. If there are no related inventions or discoveries, use "".</li>
-</ul>
-<p>Remember to escape quotes in JSON strings.</p>
-</blockquote>
-<p>I found empirically that using JSON mode yielded worse results, but that not using JSON mode, I was able to easily extract JSON from the response. Sometimes it came in markdown-style code blocks, which are easy enough to strip. I then validate the resulting JSON object with <a href="https://pydantic.dev/">pydantic</a>, ensuring the types make sense and then sanity check it so that values are within ranges. If things do not validate, I automatically retry. Finally the script serializes each invention on the page in a Tab Separated Value (TSV) format, so that it can be copied from the terminal and pasted into my <a href="https://docs.google.com/spreadsheets/d/1hDNXas7DzwglB95HV2_2u1utWAwBZR2hQHlMPz-fj5A/edit#gid=1533876043">master spreadsheet</a>. Once entered into the spreadsheet, I can iterate on the content manually.</p>
-<p>Here are my observations from extracting ~300 cards from Asimov's encyclopedia using this AI-infused workflow:</p>
-<ul>
-<li><strong>Title</strong>: works quite well if the section is identified. About 2% of the sections are ignored.</li>
-<li><strong>Year</strong>: works great with almost no errors.</li>
-<li><strong>Summary</strong>: often wrong or incomplete, missing key details, especially when multiple inventions are mentioned under the same heading.</li>
-<li><strong>Inventor</strong>: name works reasonably well when only one person is mentioned. A challenge arises when Asimov refers to previously mentioned people by just their last name. I haven't yet built a system for resolving full names from last names yet.</li>
-<li><strong>Location</strong>: works well too, but there are tricky cases like United Kingdom / Great Britain / England. Also expect failures when multiple places are mentioned in Asimov's blurb.</li>
-<li><strong>Field</strong>: sometimes wrong, often defaulting to "Science". Sub-fields were also sometimes muddled or overly specific. One common confusion is the preference of "Science:Astronomy" over "Space". To be honest, which field an invention or discovery belongs to is often fuzzy even for a human. The greatest discoveries span multiple fields or create new fields.</li>
-<li><strong>Related</strong>: inventions are often missing, especially if none are explicitly mentioned in the originating text.</li>
-</ul>
-<h3>Aside on page boundaries</h3>
-<p>Many of Asimov's invention &amp; discovery descriptions span page boundaries. In the example above, Glider begins on 367 and wraps to the next page; Cholera begins on 368 and continues further.</p>
-<p>I began working on an improved pipeline for handling page wrapped text, but realized that in practice, I needed to make revisions to many summarized card descriptions to make them more terse and informative than the AI generated summary. When I did this for inventions and discoveries that extended onto a second page, I ended up also manually incorporating content that was only available below the fold. This is not so bad because I'm curious about Asimov's invention &amp; discovery stories, so end up at least skimming Asimov's original text anyway.</p>
-<p>To handle the page boundary robustly in the future, I'm imagining a two pass solution: 1) Extract the headings from the page. 2) Send a bi-fold image of the current and next page, and in the prompt, ask to provide summaries for the headings extracted from the first pass. How well <code>gpt-4o</code> or the next crop of models will handle multi-page images remains to be seen.</p>
-<h3>Data workflow</h3>
-<p>Here's my overall data extraction workflow:</p>
-<p><img loading="lazy" alt="Three windows showing the accelerated data workflow." src="asimov-ai-workflow.png" /></p>
-<p>I run the script for a range of pages:</p>
-<p><code>&gt; python3 src/extract_cards.py --from=388 --to=400</code></p>
-<p>This outputs TSV for all entries on the page (terminal, window 2). I copy the TSV into the master spreadsheet (sheets, window 3), and then cross-reference the fields with the original text (preview, window 1).</p>
-<p>Once ready, the spreadsheet is exported as TSV. I then load this TSV in the <a href="https://invention.cards">https://invention.cards</a> site, and also use it as the source of truth for further processing. The inventions and discoveries on page 367-368 will be transformed into cards like this: <a href="https://invention.cards/glider">Glider</a>, <a href="https://invention.cards/cholera">Cholera</a>, <a href="https://invention.cards/kerosene">Kerosene</a>, and <a href="https://invention.cards/age-of-the-sun">Age of the sun</a>.</p>
-<p><img loading="lazy" alt="Four cards from 1853-54." src="asimov-cardified.jpg" /></p>
-<p>At this point you might be wondering where the snazzy images came from. Read on to find out!</p>
-<h1>Visually consistent imagery</h1>
-<p>After I have a TSV file of inventions and discoveries from the AI-assisted process I described above, we can begin generating consistent imagery for these inventions. I use OpenAI's <code>dall-e-3</code> model to generate an image using the metadata provided. The f-string prompt looks something like this:</p>
-<blockquote>
-<ul>
-<li>Title: {invention.title}</li>
-<li>Description: {invention.summary}</li>
-<li>Category: {invention.field}</li>
-<li>Year: {invention.year}</li>
-<li>Person: {invention.inventor}</li>
-</ul>
-<p>Generate vibrant art nouveau for the invention/discovery described above. The image should be a single object or scene that represents the invention/discovery.</p>
-</blockquote>
-<p>The results are stylistically consistent and visually pleasing. Sometimes things are a bit off though. Here are a few failure modes I've observed:</p>
-<p>A. The image does not correspond to the factual details of the card (e.g. <a href="https://invention.cards/aerodynamics">Aerodynamics (1809)</a>, <a href="https://invention.cards/binary-system">Binary System (1700)</a> pictured):</p>
-<p><img loading="lazy" alt="Binary Systems bloopers" src="binary-system-problems.jpg" /></p>
-<p>B. The card title has multiple meanings, and the image generator latches on to the wrong one (e.g. <a href="https://invention.cards/percussion">Percussion (1761)</a> and <a href="https://invention.cards/black-bodies">Black Bodies (1860)</a> pictured):</p>
-<p><img loading="lazy" alt="Black Bodies bloopers" src="black-bodies-problems.jpg" /></p>
-<p>C. The card is obscure and the image generator doesn't really know what to do (e.g. <a href="https://invention.cards/discovery-of-lanthanum">Lanthanum (1839)</a>, <a href="https://invention.cards/molybdenum">Molybdenum (1778)</a>, and <a href="https://invention.cards/thallium">Thallium (1861)</a> pictured):</p>
-<p><img loading="lazy" alt="Thallium bloopers" src="thallium-problems.jpg" /></p>
-<p>D. The card is abstract and the image generator doesn't really know what to do (e.g. <a href="https://invention.cards/celsius">Celsius (1742)</a>, <a href="https://invention.cards/celluloid">Celluloid (1869)</a>, and <a href="https://invention.cards/positive-negative-charge">Positive negative charge (1733)</a> pictured):</p>
-<p><img loading="lazy" alt="Positive Negative Charge bloopers" src="positive-negative-charge-problems.jpg" /></p>
-<p>E. The card includes an object that the image generator struggles to generate, so creates a crazy version of the object (e.g. <a href="https://invention.cards/safety-pin">Safety Pin (1849)</a>, <a href="https://invention.cards/telescope">Telescope (1668)</a>):</p>
-<p><img loading="lazy" alt="Telescope and Safety Pin bloopers" src="telescope-safety-pin-problems.jpg" /></p>
-<p>Two common and undesirable occurrences in these generated card images are people and text. The image often focuses on the visage of the inventor to the detriment of his actual invention. Sometimes it's not the inventor or the discoverer, but a beautiful woman depicted in art nouveau style. The other failure mode is that the image contains unnecessary text. My favorite is when it is prominently misspelled, as in this set of attempts for <a href="https://invention.cards/carbon-dioxide">Carbon Dioxide (1754)</a>.</p>
-<p><img loading="lazy" alt="Carbon Dioxide misspelling bloopers" src="carbon-dioxide-spelling-bloopers.jpg" /></p>
-<p>First I tried threats to discourage these misbehaviors. Unfortunately threatening to kill <code>dall-e-3</code>'s firstborn child triggers their AI safety subsystem. Then I tried cajoling. In the end I ended up pleading with very clear instructions. The prompt ends with:</p>
-<blockquote>
-<p>Please do not include any typography or text. Please do not draw any people.</p>
-</blockquote>
-<p>This helps but does not fully solve the problem. Roughly ~10% of the images still suffer from unnecessary people and text.</p>
-<h3>Image workflow</h3>
-<p>As a result of various problems in image generation, I can't fully trust the system to do a good job. So I've become the human in this AI loop. Let me describe my workflow.</p>
-<p>My script generates images for cards spanning a range of years, saving the corresponding images in a directory with the same filename as the card's identifier</p>
-<p><code>&gt; python3 src/gen_card_image.py --from_year=-100000000 --to_year=2000</code></p>
-<p>After these images are generated, I review them. I leave the ones I like untouched and rename the duds, adding a suffix (e.g. <code>carbon-dioxide.jpg</code> becomes <code>carbon-dioxide-1.jpg</code>). After this pass, I run the script again which will ignore existing images unless forced. Now I have a smaller set of images to review and rename. Rinse and repeat. At the end of this iterative process, I have a list of canonical imagery for each invention.</p>
-<p>I'd say that more than half of the card images generated on the first pass are good enough for my bar. Some images end up requiring multiple generations and eventually produce something compelling. Other cards fail completely and require workarounds. In some cases, like <a href="https://invention.cards/morphine">Morphine (1805)</a>, <code>dall-e-3</code> simply refused to generate any image because it violated their policies. Winners don't use drugs!</p>
-<p>In other cases, <code>dall-e-3</code> gets confused by Asimov's terms and generates consistently wonky images. In these rare cases, I took liberties and retitled the card. Though a separture from the original text, the new names are less confusing to both the image generator and to the general public. I renamed <a href="https://invention.cards/black-bodies">Black Bodies (1860)</a> to "Blackbody Radiation" to be able to generate images without a black human body. Similarly, I renamed <a href="https://invention.cards/percussion">Percussion (1761)</a>, to "Medical Percussion" to avoid spurious musical instruments.</p>
 
         
       </div>

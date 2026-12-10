@@ -38,7 +38,7 @@
 
   <!-- Styles -->
   <link
-  href='//fonts.googleapis.com/css?family=Roboto+Condensed:300|Open+Sans+Condensed:700|Source+Serif+Pro:400,700|Inconsolata' rel='stylesheet' type='text/css'>
+  href='//fonts.googleapis.com/css?family=Roboto+Condensed:300|Open+Sans+Condensed:700|Source+Serif+Pro:400,400i,700,700i|Inconsolata' rel='stylesheet' type='text/css'>
   <link rel='stylesheet' href='/static/css/style.css'>
   <link rel='stylesheet' href='/static/css/prism.css'>
 
@@ -59,6 +59,31 @@
 </header>
 
 <section id='main'>
+
+
+
+<article class="type-post">
+  <a href='/idea-machine'><h1 class='title'>Idea Machine: an antidote to LLM fixation</h1></a>
+  <div class='body'>
+    <p>Ask almost any LLM to pick a random number between one and ten, and it'll pick seven. Ask a person the same question and expect a far greater variety of answers: seven is still the top choice, but only about a third will pick it. The models have learned the favorite but lost the spread.</p>
+<p>When we design something, our first ideas tend to stick. Designers call this fixation, and it has been studied since <a href="https://doi.org/10.1016/0142-694X(91)90003-F">at least 1991</a>. An LLM <a href="https://luminate-research.github.io/">could be a cure</a> for this problem, but LLMs <a href="https://arxiv.org/abs/2602.20408">"exhibit fixation just as humans do"</a>! Asked for inventions over and over, a model keeps returning to the same few families of ideas even when told to explore elsewhere.</p>
+<p>So I built the Idea Machine, a pipeline that takes in a brief for a physical invention and uses it to repeatedly generate new ideas until the model's favorites are used up, then steers the model away from them to increase diversity. Steering with three distinct strategies found up to four times as many new good families as continuing to ask for more.</p>
+<video src="/idea-machine/idea-machine-replay.mp4" poster="idea-machine-replay-poster.jpg" autoplay muted loop playsinline controls></video>
+
+
+  </div>
+  
+  <a href="/idea-machine" class="readmore" title="Continue reading...">
+    Continued &rarr;
+  </a>
+  
+  
+</article>
+
+
+
+
+
 
 
 
@@ -552,35 +577,6 @@
     <time class='published'>March 27, 2026</time>
   </div>
 </article>
-
-
-
-
-
-
-<article class="type-post">
-  <a href='/alloy-local-first-ai-workbench'><h1 class='title'>Alloy: a local-first AI workbench</h1></a>
-  <div class='body'>
-    <p>AI model vendors usually ship their own desktop apps, and aside from coding agents, these tend to be the ways in which I interface with AIs the most. But these apps are sticky by design: each vendor wants you to stay with them and continue to use them. As a result, I tend to have very lumpy usage patterns, focusing on one model at a time to the detriment of the others. This leads to an incomplete understanding of the ever-shifting AI landscape, with models constantly leapfrogging one another on the leaderboards.</p>
-<p>To remedy this, I built my own web-based desktop app which is model agnostic. Beyond easy access to Gemini, Grok, Claude, and GPT, I had a few additional goals in mind:</p>
-<ol>
-<li>Local-first: all conversations are stored as plaintext</li>
-<li>Build an orchestrator to gain intuition around agents, tools, skills, etc,</li>
-<li>Play around with new interaction patterns beyond the usual chat-and-wait</li>
-</ol>
-<p>The result of this is Alloy, which I began in December and have used daily since then. With it, I've been able to more easily see how good each model is at using tools, agent skills, etc. Alloy also serves as a personal playground for experimenting with new interaction patterns: freewriting with a quiet AI collaborator, delegating to sub-agents mid-conversation, and setting up triggers that monitor the world on your behalf.</p>
-<p><img alt="Alloy simple screenshot" src="/alloy-local-first-ai-workbench/alloy-simple-screenshot.png" /></p>
-
-  </div>
-  
-  <a href="/alloy-local-first-ai-workbench" class="readmore" title="Continue reading...">
-    Continued &rarr;
-  </a>
-  
-  
-</article>
-
-
 
 
 

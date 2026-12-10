@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="442" viewBox="0 0 1100 442" role="img" aria-labelledby="title desc">
+<title id="title">How the judge rated families that came later, and ideas that came later</title>
+<desc id="desc">Eight requests, 302 families, 9358 ideas. Asked-for: families from first fifth to last 73% to 59%, ideas 64% to 66%; Works: families from first fifth to last 46% to 37%, ideas 57% to 56%; Novel: families from first fifth to last 43% to 60%, ideas 46% to 47%; Quality: families from first fifth to last 2.9 to 2.5, ideas 2.9 to 2.9.</desc>
+<style>
+  text { font-family: Helvetica, Arial, sans-serif; fill: #182f36; }
+  .head { font-size: 22px; font-weight: bold; }
+  .panel { font-size: 16px; font-weight: bold; }
+  .sub { font-size: 12.5px; fill: #53686e; font-weight: normal; }
+  .tick { font-size: 12.5px; fill: #53686e; }
+  .leg { font-size: 15px; }
+  .val { font-size: 13.5px; font-weight: bold; }
+  .ival { font-size: 13px; fill: #53686e; }
+  .note { font-size: 13px; fill: #53686e; }
+</style>
+<rect width="1100" height="420" fill="#f3f6f4"/>
+<text class="head" x="20.0" y="40.0" text-anchor="start">How the judge rated early and late families</text>
+<path d="M20 77h26" stroke="#182f36" stroke-width="2.5"/><circle cx="33" cy="77" r="4.5" fill="#182f36"/>
+<text class="leg" x="54.0" y="82.0" text-anchor="start">Families, by when they first appeared</text>
+<path d="M360 77h26" stroke="#9aaeb2" stroke-width="2.5" stroke-dasharray="5 4"/><circle cx="373" cy="77" r="4.5" fill="#9aaeb2"/>
+<text class="leg" x="394.0" y="82.0" text-anchor="start">Ideas, by when they were made</text>
+<text class="panel" x="20.0" y="128">Asked-for<tspan class="sub" dx="8">% whole</tspan></text>
+<path d="M60.0 370.0H262.5" stroke="#c8d4d4" stroke-width="1"/>
+<text class="tick" x="54.0" y="374.0" text-anchor="end">0%</text>
+<path d="M60.0 260.0H262.5" stroke="#c8d4d4" stroke-width="1"/>
+<text class="tick" x="54.0" y="264.0" text-anchor="end">50%</text>
+<path d="M60.0 150.0H262.5" stroke="#c8d4d4" stroke-width="1"/>
+<text class="tick" x="54.0" y="154.0" text-anchor="end">100%</text>
+<path d="M74.0 233.7V224.2" stroke="#9aaeb2" stroke-width="1.5" opacity="0.6"/>
+<path d="M117.6 236.0V226.5" stroke="#9aaeb2" stroke-width="1.5" opacity="0.6"/>
+<path d="M161.2 235.2V225.6" stroke="#9aaeb2" stroke-width="1.5" opacity="0.6"/>
+<path d="M204.9 234.1V224.2" stroke="#9aaeb2" stroke-width="1.5" opacity="0.6"/>
+<path d="M248.5 230.6V221.3" stroke="#9aaeb2" stroke-width="1.5" opacity="0.6"/>
+<path d="M74.0 228.9L117.6 231.2L161.2 230.6L204.9 229.2L248.5 225.8" fill="none" stroke="#9aaeb2" stroke-width="2.5" stroke-dasharray="5 4"/>
+<circle cx="74.0" cy="228.9" r="4.5" fill="#9aaeb2" stroke="#f3f6f4" stroke-width="2"/>
+<circle cx="117.6" cy="231.2" r="4.5" fill="#9aaeb2" stroke="#f3f6f4" stroke-width="2"/>
+<circle cx="161.2" cy="230.6" r="4.5" fill="#9aaeb2" stroke="#f3f6f4" stroke-width="2"/>
+<circle cx="204.9" cy="229.2" r="4.5" fill="#9aaeb2" stroke="#f3f6f4" stroke-width="2"/>
+<circle cx="248.5" cy="225.8" r="4.5" fill="#9aaeb2" stroke="#f3f6f4" stroke-width="2"/>
+<path d="M74.0 226.2V193.0" stroke="#182f36" stroke-width="1.5" opacity="0.6"/>
+<path d="M117.6 252.0V206.1" stroke="#182f36" stroke-width="1.5" opacity="0.6"/>
+<path d="M161.2 258.7V209.8" stroke="#182f36" stroke-width="1.5" opacity="0.6"/>
+<path d="M204.9 245.4V200.5" stroke="#182f36" stroke-width="1.5" opacity="0.6"/>
+<path d="M248.5 264.3V216.0" stroke="#182f36" stroke-width="1.5" opacity="0.6"/>
+<path d="M74.0 209.1L117.6 227.9L161.2 234.3L204.9 222.7L248.5 239.5" fill="none" stroke="#182f36" stroke-width="2.5"/>
+<circle cx="74.0" cy="209.1" r="4.5" fill="#182f36" stroke="#f3f6f4" stroke-width="2"/>
+<circle cx="117.6" cy="227.9" r="4.5" fill="#182f36" stroke="#f3f6f4" stroke-width="2"/>
+<circle cx="161.2" cy="234.3" r="4.5" fill="#182f36" stroke="#f3f6f4" stroke-width="2"/>
+<circle cx="204.9" cy="222.7" r="4.5" fill="#182f36" stroke="#f3f6f4" stroke-width="2"/>
+<circle cx="248.5" cy="239.5" r="4.5" fill="#182f36" stroke="#f3f6f4" stroke-width="2"/>
+<text class="val" x="74.0" y="186.0" text-anchor="middle">73%</text>
+<text class="val" x="248.5" y="280.3" text-anchor="middle">59%</text>
+<text class="tick" x="74.0" y="392.0" text-anchor="middle">early</text>
+<text class="tick" x="248.5" y="392.0" text-anchor="middle">late</text>
+<text class="panel" x="292.5" y="128">Works<tspan class="sub" dx="8">% yes</tspan></text>
+<path d="M332.5 370.0H535.0" stroke="#c8d4d4" stroke-width="1"/>
+<text class="tick" x="326.5" y="374.0" text-anchor="end">0%</text>
+<path d="M332.5 260.0H535.0" stroke="#c8d4d4" stroke-width="1"/>
+<text class="tick" x="326.5" y="264.0" text-anchor="end">50%</text>
+<path d="M332.5 150.0H535.0" stroke="#c8d4d4" stroke-width="1"/>
+<text class="tick" x="326.5" y="154.0" text-anchor="end">100%</text>
+<path d="M346.5 250.5V241.1" stroke="#9aaeb2" stroke-width="1.5" opacity="0.6"/>
+<path d="M390.1 251.6V241.6" stroke="#9aaeb2" stroke-width="1.5" opacity="0.6"/>
+<path d="M433.8 249.4V239.8" stroke="#9aaeb2" stroke-width="1.5" opacity="0.6"/>
+<path d="M477.4 252.9V242.7" stroke="#9aaeb2" stroke-width="1.5" opacity="0.6"/>
+<path d="M521.0 251.5V241.3" stroke="#9aaeb2" stroke-width="1.5" opacity="0.6"/>
+<path d="M346.5 245.7L390.1 246.7L433.8 244.5L477.4 247.8L521.0 246.5" fill="none" stroke="#9aaeb2" stroke-width="2.5" stroke-dasharray="5 4"/>
+<circle cx="346.5" cy="245.7" r="4.5" fill="#9aaeb2" stroke="#f3f6f4" stroke-width="2"/>
+<circle cx="390.1" cy="246.7" r="4.5" fill="#9aaeb2" stroke="#f3f6f4" stroke-width="2"/>
+<circle cx="433.8" cy="244.5" r="4.5" fill="#9aaeb2" stroke="#f3f6f4" stroke-width="2"/>
+<circle cx="477.4" cy="247.8" r="4.5" fill="#9aaeb2" stroke="#f3f6f4" stroke-width="2"/>
+<circle cx="521.0" cy="246.5" r="4.5" fill="#9aaeb2" stroke="#f3f6f4" stroke-width="2"/>
+<path d="M346.5 283.9V252.8" stroke="#182f36" stroke-width="1.5" opacity="0.6"/>
+<path d="M390.1 313.0V279.5" stroke="#182f36" stroke-width="1.5" opacity="0.6"/>
+<path d="M433.8 298.7V257.7" stroke="#182f36" stroke-width="1.5" opacity="0.6"/>
+<path d="M477.4 314.1V270.2" stroke="#182f36" stroke-width="1.5" opacity="0.6"/>
+<path d="M521.0 312.8V266.1" stroke="#182f36" stroke-width="1.5" opacity="0.6"/>
+<path d="M346.5 268.4L390.1 296.4L433.8 278.5L477.4 292.5L521.0 288.5" fill="none" stroke="#182f36" stroke-width="2.5"/>
+<circle cx="346.5" cy="268.4" r="4.5" fill="#182f36" stroke="#f3f6f4" stroke-width="2"/>
+<circle cx="390.1" cy="296.4" r="4.5" fill="#182f36" stroke="#f3f6f4" stroke-width="2"/>
+<circle cx="433.8" cy="278.5" r="4.5" fill="#182f36" stroke="#f3f6f4" stroke-width="2"/>
+<circle cx="477.4" cy="292.5" r="4.5" fill="#182f36" stroke="#f3f6f4" stroke-width="2"/>
+<circle cx="521.0" cy="288.5" r="4.5" fill="#182f36" stroke="#f3f6f4" stroke-width="2"/>
+<text class="val" x="346.5" y="299.9" text-anchor="middle">46%</text>
+<text class="val" x="521.0" y="328.8" text-anchor="middle">37%</text>
+<text class="tick" x="346.5" y="392.0" text-anchor="middle">early</text>
+<text class="tick" x="521.0" y="392.0" text-anchor="middle">late</text>
+<text class="panel" x="565.0" y="128">Novel<tspan class="sub" dx="8">% novel</tspan></text>
+<path d="M605.0 370.0H807.5" stroke="#c8d4d4" stroke-width="1"/>
+<text class="tick" x="599.0" y="374.0" text-anchor="end">0%</text>
+<path d="M605.0 260.0H807.5" stroke="#c8d4d4" stroke-width="1"/>
+<text class="tick" x="599.0" y="264.0" text-anchor="end">50%</text>
+<path d="M605.0 150.0H807.5" stroke="#c8d4d4" stroke-width="1"/>
+<text class="tick" x="599.0" y="154.0" text-anchor="end">100%</text>
+<path d="M619.0 272.7V262.8" stroke="#9aaeb2" stroke-width="1.5" opacity="0.6"/>
+<path d="M662.6 268.4V257.7" stroke="#9aaeb2" stroke-width="1.5" opacity="0.6"/>
+<path d="M706.2 264.8V254.8" stroke="#9aaeb2" stroke-width="1.5" opacity="0.6"/>
+<path d="M749.9 267.7V257.9" stroke="#9aaeb2" stroke-width="1.5" opacity="0.6"/>
+<path d="M793.5 271.5V262.1" stroke="#9aaeb2" stroke-width="1.5" opacity="0.6"/>
+<path d="M619.0 267.7L662.6 263.0L706.2 260.1L749.9 262.9L793.5 266.8" fill="none" stroke="#9aaeb2" stroke-width="2.5" stroke-dasharray="5 4"/>
+<circle cx="619.0" cy="267.7" r="4.5" fill="#9aaeb2" stroke="#f3f6f4" stroke-width="2"/>
+<circle cx="662.6" cy="263.0" r="4.5" fill="#9aaeb2" stroke="#f3f6f4" stroke-width="2"/>
+<circle cx="706.2" cy="260.1" r="4.5" fill="#9aaeb2" stroke="#f3f6f4" stroke-width="2"/>
+<circle cx="749.9" cy="262.9" r="4.5" fill="#9aaeb2" stroke="#f3f6f4" stroke-width="2"/>
+<circle cx="793.5" cy="266.8" r="4.5" fill="#9aaeb2" stroke="#f3f6f4" stroke-width="2"/>
+<path d="M619.0 292.7V254.5" stroke="#182f36" stroke-width="1.5" opacity="0.6"/>
+<path d="M662.6 275.7V229.8" stroke="#182f36" stroke-width="1.5" opacity="0.6"/>
+<path d="M706.2 256.9V216.6" stroke="#182f36" stroke-width="1.5" opacity="0.6"/>
+<path d="M749.9 292.4V242.3" stroke="#182f36" stroke-width="1.5" opacity="0.6"/>
+<path d="M793.5 262.1V213.2" stroke="#182f36" stroke-width="1.5" opacity="0.6"/>
+<path d="M619.0 274.4L662.6 252.4L706.2 235.8L749.9 267.4L793.5 238.9" fill="none" stroke="#182f36" stroke-width="2.5"/>
+<circle cx="619.0" cy="274.4" r="4.5" fill="#182f36" stroke="#f3f6f4" stroke-width="2"/>
+<circle cx="662.6" cy="252.4" r="4.5" fill="#182f36" stroke="#f3f6f4" stroke-width="2"/>
+<circle cx="706.2" cy="235.8" r="4.5" fill="#182f36" stroke="#f3f6f4" stroke-width="2"/>
+<circle cx="749.9" cy="267.4" r="4.5" fill="#182f36" stroke="#f3f6f4" stroke-width="2"/>
+<circle cx="793.5" cy="238.9" r="4.5" fill="#182f36" stroke="#f3f6f4" stroke-width="2"/>
+<text class="val" x="619.0" y="308.7" text-anchor="middle">43%</text>
+<text class="val" x="793.5" y="206.2" text-anchor="middle">60%</text>
+<text class="tick" x="619.0" y="392.0" text-anchor="middle">early</text>
+<text class="tick" x="793.5" y="392.0" text-anchor="middle">late</text>
+<text class="panel" x="837.5" y="128">Quality<tspan class="sub" dx="8">mean score, 1–5</tspan></text>
+<path d="M877.5 370.0H1080.0" stroke="#c8d4d4" stroke-width="1"/>
+<text class="tick" x="871.5" y="374.0" text-anchor="end">1</text>
+<path d="M877.5 315.0H1080.0" stroke="#c8d4d4" stroke-width="1"/>
+<text class="tick" x="871.5" y="319.0" text-anchor="end">2</text>
+<path d="M877.5 260.0H1080.0" stroke="#c8d4d4" stroke-width="1"/>
+<text class="tick" x="871.5" y="264.0" text-anchor="end">3</text>
+<path d="M877.5 205.0H1080.0" stroke="#c8d4d4" stroke-width="1"/>
+<text class="tick" x="871.5" y="209.0" text-anchor="end">4</text>
+<path d="M877.5 150.0H1080.0" stroke="#c8d4d4" stroke-width="1"/>
+<text class="tick" x="871.5" y="154.0" text-anchor="end">5</text>
+<path d="M891.5 269.1V264.8" stroke="#9aaeb2" stroke-width="1.5" opacity="0.6"/>
+<path d="M935.1 269.5V265.1" stroke="#9aaeb2" stroke-width="1.5" opacity="0.6"/>
+<path d="M978.8 269.0V264.4" stroke="#9aaeb2" stroke-width="1.5" opacity="0.6"/>
+<path d="M1022.4 270.4V266.2" stroke="#9aaeb2" stroke-width="1.5" opacity="0.6"/>
+<path d="M1066.0 269.5V265.4" stroke="#9aaeb2" stroke-width="1.5" opacity="0.6"/>
+<path d="M891.5 267.0L935.1 267.4L978.8 266.7L1022.4 268.4L1066.0 267.6" fill="none" stroke="#9aaeb2" stroke-width="2.5" stroke-dasharray="5 4"/>
+<circle cx="891.5" cy="267.0" r="4.5" fill="#9aaeb2" stroke="#f3f6f4" stroke-width="2"/>
+<circle cx="935.1" cy="267.4" r="4.5" fill="#9aaeb2" stroke="#f3f6f4" stroke-width="2"/>
+<circle cx="978.8" cy="266.7" r="4.5" fill="#9aaeb2" stroke="#f3f6f4" stroke-width="2"/>
+<circle cx="1022.4" cy="268.4" r="4.5" fill="#9aaeb2" stroke="#f3f6f4" stroke-width="2"/>
+<circle cx="1066.0" cy="267.6" r="4.5" fill="#9aaeb2" stroke="#f3f6f4" stroke-width="2"/>
+<path d="M891.5 273.8V258.7" stroke="#182f36" stroke-width="1.5" opacity="0.6"/>
+<path d="M935.1 292.6V275.7" stroke="#182f36" stroke-width="1.5" opacity="0.6"/>
+<path d="M978.8 281.5V263.1" stroke="#182f36" stroke-width="1.5" opacity="0.6"/>
+<path d="M1022.4 299.3V278.0" stroke="#182f36" stroke-width="1.5" opacity="0.6"/>
+<path d="M1066.0 298.3V277.8" stroke="#182f36" stroke-width="1.5" opacity="0.6"/>
+<path d="M891.5 266.4L935.1 284.1L978.8 272.2L1022.4 288.8L1066.0 288.1" fill="none" stroke="#182f36" stroke-width="2.5"/>
+<circle cx="891.5" cy="266.4" r="4.5" fill="#182f36" stroke="#f3f6f4" stroke-width="2"/>
+<circle cx="935.1" cy="284.1" r="4.5" fill="#182f36" stroke="#f3f6f4" stroke-width="2"/>
+<circle cx="978.8" cy="272.2" r="4.5" fill="#182f36" stroke="#f3f6f4" stroke-width="2"/>
+<circle cx="1022.4" cy="288.8" r="4.5" fill="#182f36" stroke="#f3f6f4" stroke-width="2"/>
+<circle cx="1066.0" cy="288.1" r="4.5" fill="#182f36" stroke="#f3f6f4" stroke-width="2"/>
+<text class="val" x="891.5" y="251.7" text-anchor="middle">2.9</text>
+<text class="val" x="1066.0" y="314.3" text-anchor="middle">2.5</text>
+<text class="tick" x="891.5" y="392.0" text-anchor="middle">early</text>
+<text class="tick" x="1066.0" y="392.0" text-anchor="middle">late</text>
+<g id="post-mark"><rect x="0" y="420" width="1100" height="22" fill="#f3f6f4"/><text x="1086" y="434" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#8a9a9e">smus.com/idea-machine</text></g>
+</svg>
