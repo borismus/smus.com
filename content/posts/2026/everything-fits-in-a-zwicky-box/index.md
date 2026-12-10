@@ -68,21 +68,21 @@ So I aim to keep the box small to begin with: at most five axes, ideally fewer. 
 A small box still holds a thousand boats, more than anyone will read. What it buys me is a box I can take in at a glance, small enough to spot the pairs of axes I actually want to compare.
 
 # Cross two axes, hold the rest fixed
-I wanted to compare two things about the boat: how it holds a steady height on the water, and what I do with the main foil back on the beach. I can put those two jobs on a grid. But if I leave the rest of the box open, each square still contains a whole family of possible boats:
+I wanted to compare two things about the boat: how it holds a steady height on the water, and what I do with the main foil back on the beach. I can put those two jobs on a grid. But if I leave the rest of the box open, each cell still contains a whole family of possible boats:
 
 ![Same two jobs, other design choices left open](boat-ride-height-and-stowage-open.png)
 
-The copilot generated these concepts and drew them. Look at the bottom-right square: a stubby runabout and a long, narrow tandem. Both use a wand to regulate ride height, and both have detachable foils. Two boats can agree on everything this grid shows and still be quite different boats.
+The copilot generated these concepts and drew them. Look at the bottom-right cell: a stubby runabout and a long, narrow tandem. Both use a wand to regulate ride height, and both have detachable foils. Two boats can agree on everything this grid shows and still be quite different boats.
 
 Now read across the bottom row. I wanted to compare three ways to stow a foil, but along the way I also acquired a different hull and a bubble canopy. If one boat caught my eye, it was hard to say what I liked about it.
 
-So I picked one way to do each of the three remaining jobs: a wide, shallow hull supports the riders at rest, spray rails deflect water, and an EPS foam core keeps it light enough to lift. I used the box UI to redraw the illustrations for each cell. Now it's the same boat in every square, and the only differences are the two I wanted to compare:
+So I picked one way to do each of the three remaining jobs: a wide, shallow hull supports the riders at rest, spray rails deflect water, and an EPS foam core keeps it light enough to lift. I used the box UI to redraw the illustrations for each cell. Now it's the same boat in every cell, and the only differences are the two I wanted to compare:
 
-![Same boat in every square](boat-ride-height-and-stowage-fixed.png)
+![Same boat in every cell](boat-ride-height-and-stowage-fixed.png)
 
 All three bottom sketches use a wand that skims the surface and adjusts a flap on the foil. On the left, the foil swings up alongside the hull. In the middle, it folds into a recess inside the boat. On the right, you pull it off and carry it separately.
 
-Now look at the top-middle square. In the first grid it was empty: none of the generated concepts folded a V-foil inside the hull, and it's the pair the model called a tension. Here it fits neatly into the footwell. But it's just a sketch, and the V fits because the copilot drew it small. Real foils can be huge: a V that lifts two people may be wider than the boat. Whether it folds into the footwell, or whether the hinge clears the seats, the box can't say. That's as far as it goes.
+Now look at the top-middle cell. In the first grid it was empty: none of the generated concepts folded a V-foil inside the hull, and it's the pair the model called a tension. Here it fits neatly into the footwell. But it's just a sketch, and the V fits because the copilot drew it small. Real foils can be huge: a V that lifts two people may be wider than the boat. Whether it folds into the footwell, or whether the hinge clears the seats, the box can't say. That's as far as it goes.
 
 # The design spiral
 I started out imagining a million eager interns exploring every combination. They couldn't even rule combinations out. Look again at Boyd's briefing: he pulled the skis, motor, handlebars and treads off himself, and only then asked "What do we have?" He called the two steps analysis and synthesis. The model was happy to synthesize. The analysis, deciding which parts and which questions, was left to me.
