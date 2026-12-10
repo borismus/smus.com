@@ -137,7 +137,7 @@ Back to the LLM's affinity for seven. The Idea Machine can dig up the threes and
 
 My guess is that readers will prefer the early families most and the after-the-stop families least. I'm also slightly concerned that y'all aren't that into portable drum kits. But anyway, if you haven't yet, [take the quiz](https://borismus.github.io/idea-machine/quiz/). I'll update this post with a first look at 10 responses and, if we get there, a meatier one at 50.
 
-If you want to look at a whole pile, every idea, family and strategy for all eight briefs is in the [replay viewer](https://borismus.github.io/idea-machine/viewer/). Thanks for reading. As always, I'd love to hear your thoughts.
+If you want to look at a whole pile, every idea, family and strategy for all eight briefs is in the [replay viewer](https://borismus.github.io/idea-machine/viewer/).
 
 <script>
 (function () {
