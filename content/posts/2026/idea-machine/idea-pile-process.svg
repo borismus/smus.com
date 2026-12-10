@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="832" viewBox="0 0 1100 832" role="img" aria-labelledby="title desc">
+<title id="title">How the idea pile works, and three strategies and a control for going on once new families come rarely</title>
+<desc id="desc">Top: from a request, Claude proposes eight ideas at a time, each time shown the titles of 24 earlier ideas at random and asked for something else. Codex judges each one against the request and the real products research found, and files every idea into a family, or none; 20 ideas in none start new families. This repeats until 200 ideas in a row bring no new family with a good idea in it; on the drum kit, the last new family came at idea 765 and the pile stopped at 1,053. Bottom: from where the pile stopped, a control and three strategies get the same Claude budget: more of the same (the control), and the strategies fill the gaps in a grid, novelty cells (avoid the cells already covered) and novelty families (avoid the families already found). Codex judges all their ideas together without knowing which one made which, then sorts the pile and everything after it together from scratch, with a fresh rule. A family is new if none of its good ideas came from the pile before the stop. Over eight requests: more of the same 10, fill the gaps 29, novelty cells 13, novelty families 43.</desc>
+<defs><marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+  <path d="M0 0L10 5L0 10z" fill="#182f36"/></marker></defs>
+<style>
+  text { font-family: Helvetica, Arial, sans-serif; fill: #182f36; }
+  .head { font-size: 22px; font-weight: bold; }
+  .step { font-size: 18px; font-weight: bold; }
+  .body { font-size: 15px; fill: #53686e; }
+  .axis { font-size: 14px; fill: #53686e; }
+  .axn { font-weight: bold; fill: #182f36; }
+  .quote { font-size: 15px; font-style: italic; }
+  .small { font-size: 13px; fill: #53686e; }
+  .tag { font-size: 11px; font-weight: bold; letter-spacing: .06em; fill: #53686e; }
+  .num { font-size: 14px; font-weight: bold; }
+</style>
+<rect width="1100" height="810" fill="#f3f6f4"/>
+<text class="head" x="20" y="40" text-anchor="start">The pile</text>
+<rect x="20" y="84" width="170" height="150" rx="6" fill="#ffffff" stroke="#182f36" stroke-width="1.5"/>
+<text class="step" x="36" y="114" text-anchor="start">A request</text>
+<text class="quote" x="36" y="142" text-anchor="start">“A portable electric</text>
+<text class="quote" x="36" y="161" text-anchor="start">drum kit I can play</text>
+<text class="quote" x="36" y="180" text-anchor="start">outdoors”</text>
+<path d="M190 159.0H226" fill="none" stroke="#182f36" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="230" y="84" width="200" height="150" rx="6" fill="#ffffff" stroke="#182f36" stroke-width="1.5"/>
+<rect x="246" y="98" width="59" height="20" rx="10" fill="#f3f6f4" stroke="#c8d4d4"/>
+<text class="tag" x="275.6" y="112.5" text-anchor="middle">CLAUDE</text>
+<text class="step" x="246" y="146" text-anchor="start">Propose 8 ideas</text>
+<text class="body" x="246" y="172" text-anchor="start">each a short card: what</text>
+<text class="body" x="246" y="191" text-anchor="start">it is, how it works, the</text>
+<text class="body" x="246" y="210" text-anchor="start">parts to print and buy</text>
+<path d="M430 159.0H466" fill="none" stroke="#182f36" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="230" y="268" width="200" height="52" rx="6" fill="#f3f6f4" stroke="#c8d4d4" stroke-width="1.5"/>
+<text class="small" x="330" y="289" text-anchor="middle">Shown 24 earlier ideas at</text>
+<text class="small" x="330" y="307" text-anchor="middle">random: make something else</text>
+<path d="M330 268V238" fill="none" stroke="#53686e" stroke-width="1.3" marker-end="url(#ah)"/>
+<rect x="470" y="84" width="240" height="150" rx="6" fill="#ffffff" stroke="#182f36" stroke-width="1.5"/>
+<rect x="486" y="98" width="51" height="20" rx="10" fill="#f3f6f4" stroke="#c8d4d4"/>
+<text class="tag" x="511.5" y="112.5" text-anchor="middle">CODEX</text>
+<text class="step" x="486" y="144" text-anchor="start">1 · Judge each idea</text>
+<text class="axis" x="486" y="168"><tspan class="axn">Asked-for</tspan> does what was asked?</text>
+<text class="axis" x="486" y="186"><tspan class="axn">Works</tspan> could be built and work?</text>
+<text class="axis" x="486" y="204"><tspan class="axn">Novel</tspan> unlike every real product?</text>
+<text class="axis" x="486" y="222"><tspan class="axn">Quality</tspan> 1–5, only to rank</text>
+<rect x="470" y="268" width="240" height="52" rx="6" fill="#f3f6f4" stroke="#c8d4d4" stroke-width="1.5"/>
+<text class="small" x="590" y="299" text-anchor="middle">Real products found by research</text>
+<path d="M590 268V238" fill="none" stroke="#53686e" stroke-width="1.3" marker-end="url(#ah)"/>
+<path d="M710 159.0H746" fill="none" stroke="#182f36" stroke-width="1.6" marker-end="url(#ah)"/>
+<text class="small" x="728" y="151.0" text-anchor="middle">all</text>
+<rect x="750" y="84" width="330" height="150" rx="6" fill="#ffffff" stroke="#182f36" stroke-width="1.5"/>
+<rect x="766" y="98" width="51" height="20" rx="10" fill="#f3f6f4" stroke="#c8d4d4"/>
+<text class="tag" x="791.5" y="112.5" text-anchor="middle">CODEX</text>
+<text class="step" x="766" y="146" text-anchor="start">2 · Sort ideas into families</text>
+<text class="body" x="766" y="172" text-anchor="start">After 100 ideas it writes a rule for what makes</text>
+<text class="body" x="766" y="191" text-anchor="start">two designs different. It files every idea into a</text>
+<text class="body" x="766" y="210" text-anchor="start">family; 20 that fit none start new families.</text>
+<path d="M915 84V62H330V80" fill="none" stroke="#182f36" stroke-width="1.6" marker-end="url(#ah)"/>
+<text class="small" x="622" y="54" text-anchor="middle">again, until 200 ideas in a row bring no new good family</text>
+<text class="num" x="750" y="292" text-anchor="start">When it stops: the drum kit</text>
+<path d="M790 310V430H1060" fill="none" stroke="#c8d4d4" stroke-width="1.2"/>
+<polyline points="790.0,430.0 822.8,358.0 855.4,352.0 887.7,340.0 912.3,340.0 936.9,334.0 961.5,328.0 986.2,322.0 1010.8,322.0 1035.4,322.0 1060.0,322.0" fill="none" stroke="#182f36" stroke-width="2.4" stroke-linejoin="round"/>
+<circle cx="822.8" cy="358.0" r="3" fill="#182f36"/>
+<circle cx="855.4" cy="352.0" r="3" fill="#182f36"/>
+<circle cx="887.7" cy="340.0" r="3" fill="#182f36"/>
+<circle cx="912.3" cy="340.0" r="3" fill="#182f36"/>
+<circle cx="936.9" cy="334.0" r="3" fill="#182f36"/>
+<circle cx="961.5" cy="328.0" r="3" fill="#182f36"/>
+<circle cx="986.2" cy="322.0" r="3" fill="#182f36"/>
+<circle cx="1010.8" cy="322.0" r="3" fill="#182f36"/>
+<circle cx="1035.4" cy="322.0" r="3" fill="#182f36"/>
+<circle cx="1060.0" cy="322.0" r="3" fill="#182f36"/>
+<path d="M986.2 316.0V306" stroke="#53686e" stroke-dasharray="3 3"/>
+<text class="small" x="982.1538461538462" y="310" text-anchor="end">last new family, idea 765</text>
+<path d="M1060.0 328.0V430" stroke="#53686e" stroke-dasharray="3 3"/>
+<text class="small" x="782" y="327.0" text-anchor="end">18</text>
+<text class="small" x="782" y="434" text-anchor="end">0</text>
+<text class="small" x="790" y="450" text-anchor="middle">0</text>
+<text class="small" x="1060.0" y="450" text-anchor="middle">stop, 1,053</text>
+<text class="small" x="895.0" y="450" text-anchor="middle">ideas</text>
+<text class="small" x="750" y="368" text-anchor="start">good</text>
+<text class="small" x="750" y="384" text-anchor="start">families</text>
+<text class="head" x="20" y="470" text-anchor="start">After the stop</text>
+<text class="step" x="250" y="470" text-anchor="start">3 · Three strategies and a control, same Claude budget each</text>
+<rect x="20" y="540" width="170" height="150" rx="6" fill="#f3f6f4" stroke="#182f36" stroke-width="1.5"/>
+<text class="step" x="36" y="572" text-anchor="start">Diminishing</text>
+<text class="step" x="36" y="594" text-anchor="start">returns</text>
+<text class="body" x="36" y="622" text-anchor="start">new families</text>
+<text class="body" x="36" y="641" text-anchor="start">come rarely</text>
+<rect x="250" y="500" width="340" height="60" rx="6" fill="#ffffff" stroke="#182f36" stroke-width="1.5"/>
+<rect x="250" y="500" width="10" height="60" rx="3" fill="#74898e"/>
+<text class="step" x="274" y="525" text-anchor="start">More of the same</text>
+<text class="small" x="274" y="547" text-anchor="start">the control: the same prompt, nothing added</text>
+<path d="M190 615C220 615 220 530.0 246 530.0" fill="none" stroke="#182f36" stroke-width="1.4"/>
+<path d="M590 530.0C612 530.0 612 638 628 638" fill="none" stroke="#182f36" stroke-width="1.4"/>
+<rect x="250" y="572" width="340" height="60" rx="6" fill="#ffffff" stroke="#182f36" stroke-width="1.5"/>
+<rect x="250" y="572" width="10" height="60" rx="3" fill="#00a07f"/>
+<text class="step" x="274" y="597" text-anchor="start">Fill the gaps</text>
+<text class="small" x="274" y="619" text-anchor="start">aim at a gap in the grid</text>
+<path d="M190 615C220 615 220 602.0 246 602.0" fill="none" stroke="#182f36" stroke-width="1.4"/>
+<path d="M590 602.0C612 602.0 612 638 628 638" fill="none" stroke="#182f36" stroke-width="1.4"/>
+<rect x="250" y="644" width="340" height="60" rx="6" fill="#ffffff" stroke="#182f36" stroke-width="1.5"/>
+<rect x="250" y="644" width="10" height="60" rx="3" fill="#6a4ce2"/>
+<text class="step" x="274" y="669" text-anchor="start">Novelty cells</text>
+<text class="small" x="274" y="691" text-anchor="start">see the cells already taken; go outside them</text>
+<path d="M190 615C220 615 220 674.0 246 674.0" fill="none" stroke="#182f36" stroke-width="1.4"/>
+<path d="M590 674.0C612 674.0 612 638 628 638" fill="none" stroke="#182f36" stroke-width="1.4"/>
+<rect x="250" y="716" width="340" height="60" rx="6" fill="#ffffff" stroke="#182f36" stroke-width="1.5"/>
+<rect x="250" y="716" width="10" height="60" rx="3" fill="#e0601f"/>
+<text class="step" x="274" y="741" text-anchor="start">Novelty families</text>
+<text class="small" x="274" y="763" text-anchor="start">see the families found so far; make none of them</text>
+<path d="M190 615C220 615 220 746.0 246 746.0" fill="none" stroke="#182f36" stroke-width="1.4"/>
+<path d="M590 746.0C612 746.0 612 638 628 638" fill="none" stroke="#182f36" stroke-width="1.4"/>
+<path d="M626 638H632" fill="none" stroke="#182f36" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="634" y="550" width="190" height="176" rx="6" fill="#ffffff" stroke="#182f36" stroke-width="1.5"/>
+<rect x="650" y="564" width="51" height="20" rx="10" fill="#f3f6f4" stroke="#c8d4d4"/>
+<text class="tag" x="675.5" y="578.5" text-anchor="middle">CODEX</text>
+<text class="step" x="650" y="612" text-anchor="start">Judge all again</text>
+<text class="body" x="650" y="638" text-anchor="start">all together, shuffled,</text>
+<text class="body" x="650" y="657" text-anchor="start">blind to where each</text>
+<text class="body" x="650" y="676" text-anchor="start">idea came from</text>
+<path d="M824 638H854" fill="none" stroke="#182f36" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="858" y="486" width="222" height="316" rx="6" fill="#ffffff" stroke="#182f36" stroke-width="1.5"/>
+<rect x="874" y="500" width="51" height="20" rx="10" fill="#f3f6f4" stroke="#c8d4d4"/>
+<text class="tag" x="899.5" y="514.5" text-anchor="middle">CODEX</text>
+<text class="step" x="874" y="546" text-anchor="start">4 · One final sort</text>
+<text class="small" x="874" y="572" text-anchor="start">the pile and everything</text>
+<text class="small" x="874" y="590" text-anchor="start">made after the stop, from</text>
+<text class="small" x="874" y="608" text-anchor="start">scratch, with a fresh rule.</text>
+<text class="small" x="874" y="626" text-anchor="start">A family is new if the pile</text>
+<text class="small" x="874" y="644" text-anchor="start">found none of its good ideas</text>
+<text class="small" x="874" y="662" text-anchor="start">before the stop.</text>
+<text class="num" x="874" y="700" text-anchor="start">New families, eight requests</text>
+<rect x="874" y="716" width="34" height="13" rx="2" fill="#74898e"/>
+<text class="num" x="914.0" y="727.5" text-anchor="start">10</text>
+<rect x="874" y="736" width="99" height="13" rx="2" fill="#00a07f"/>
+<text class="num" x="978.6" y="747.5" text-anchor="start">29</text>
+<rect x="874" y="756" width="44" height="13" rx="2" fill="#6a4ce2"/>
+<text class="num" x="924.2" y="767.5" text-anchor="start">13</text>
+<rect x="874" y="776" width="146" height="13" rx="2" fill="#e0601f"/>
+<text class="num" x="1026.2" y="787.5" text-anchor="start">43</text>
+<g id="post-mark"><rect x="0" y="810" width="1100" height="22" fill="#f3f6f4"/><text x="1086" y="824" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#8a9a9e">smus.com/idea-machine</text></g>
+</svg>

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="422" viewBox="0 0 1100 422" role="img" aria-labelledby="title desc">
+<title id="title">How the judge rated the ideas made after the stop, by strategy</title>
+<desc id="desc">Eight requests, all ideas judged together without knowing which strategy made them; more of the same, the control, is the pile from its own stop, judged in the strategies&#8217; company. Asked-for: more of the same 50%, fill the gaps 44%, novelty cells 36%, novelty families 24%; Works: more of the same 55%, fill the gaps 30%, novelty cells 33%, novelty families 22%; Novel: more of the same 50%, fill the gaps 56%, novelty cells 65%, novelty families 82%; Quality: more of the same 3.4, fill the gaps 2.8, novelty cells 3.0, novelty families 2.6.</desc>
+<style>
+  text { font-family: Helvetica, Arial, sans-serif; fill: #182f36; }
+  .head { font-size: 22px; font-weight: bold; }
+  .panel { font-size: 16px; font-weight: bold; }
+  .sub { font-size: 12.5px; fill: #53686e; font-weight: normal; }
+  .tick { font-size: 12.5px; fill: #53686e; }
+  .leg { font-size: 15px; }
+  .val { font-size: 13.5px; font-weight: bold; }
+</style>
+<rect width="1100" height="400" fill="#f3f6f4"/>
+<text class="head" x="20.0" y="40.0" text-anchor="start">How the judge rated the ideas made after the stop</text>
+<rect x="20" y="70" width="14" height="14" rx="3" fill="#74898e"/>
+<text class="leg" x="41.0" y="83.0" text-anchor="start">More of the same</text>
+<rect x="215.4" y="70" width="14" height="14" rx="3" fill="#00a07f"/>
+<text class="leg" x="236.4" y="83.0" text-anchor="start">Fill the gaps</text>
+<rect x="385.6" y="70" width="14" height="14" rx="3" fill="#6a4ce2"/>
+<text class="leg" x="406.6" y="83.0" text-anchor="start">Novelty cells</text>
+<rect x="555.8" y="70" width="14" height="14" rx="3" fill="#e0601f"/>
+<text class="leg" x="576.8" y="83.0" text-anchor="start">Novelty families</text>
+<text class="panel" x="20.0" y="128">Asked-for<tspan class="sub" dx="8">% whole</tspan></text>
+<path d="M60.0 370.0H262.5" stroke="#c8d4d4" stroke-width="1.4"/>
+<text class="tick" x="54.0" y="374.0" text-anchor="end">0%</text>
+<path d="M60.0 260.0H262.5" stroke="#c8d4d4" stroke-width="1"/>
+<text class="tick" x="54.0" y="264.0" text-anchor="end">50%</text>
+<path d="M60.0 150.0H262.5" stroke="#c8d4d4" stroke-width="1"/>
+<text class="tick" x="54.0" y="154.0" text-anchor="end">100%</text>
+<path d="M63.0 370.0V263.6q0 -4 4 -4H103.6q4 0 4 4V370.0z" fill="#74898e"/>
+<text class="val" x="85.3" y="252.6" text-anchor="middle">50%</text>
+<path d="M113.6 370.0V277.4q0 -4 4 -4H154.2q4 0 4 4V370.0z" fill="#00a07f"/>
+<text class="val" x="135.9" y="266.4" text-anchor="middle">44%</text>
+<path d="M164.2 370.0V294.3q0 -4 4 -4H204.9q4 0 4 4V370.0z" fill="#6a4ce2"/>
+<text class="val" x="186.6" y="283.3" text-anchor="middle">36%</text>
+<path d="M214.9 370.0V321.6q0 -4 4 -4H255.5q4 0 4 4V370.0z" fill="#e0601f"/>
+<text class="val" x="237.2" y="310.6" text-anchor="middle">24%</text>
+<text class="panel" x="292.5" y="128">Works<tspan class="sub" dx="8">% yes</tspan></text>
+<path d="M332.5 370.0H535.0" stroke="#c8d4d4" stroke-width="1.4"/>
+<text class="tick" x="326.5" y="374.0" text-anchor="end">0%</text>
+<path d="M332.5 260.0H535.0" stroke="#c8d4d4" stroke-width="1"/>
+<text class="tick" x="326.5" y="264.0" text-anchor="end">50%</text>
+<path d="M332.5 150.0H535.0" stroke="#c8d4d4" stroke-width="1"/>
+<text class="tick" x="326.5" y="154.0" text-anchor="end">100%</text>
+<path d="M335.5 370.0V253.3q0 -4 4 -4H376.1q4 0 4 4V370.0z" fill="#74898e"/>
+<text class="val" x="357.8" y="242.3" text-anchor="middle">55%</text>
+<path d="M386.1 370.0V308.3q0 -4 4 -4H426.8q4 0 4 4V370.0z" fill="#00a07f"/>
+<text class="val" x="408.4" y="297.3" text-anchor="middle">30%</text>
+<path d="M436.8 370.0V301.6q0 -4 4 -4H477.4q4 0 4 4V370.0z" fill="#6a4ce2"/>
+<text class="val" x="459.1" y="290.6" text-anchor="middle">33%</text>
+<path d="M487.4 370.0V325.5q0 -4 4 -4H528.0q4 0 4 4V370.0z" fill="#e0601f"/>
+<text class="val" x="509.7" y="314.5" text-anchor="middle">22%</text>
+<text class="panel" x="565.0" y="128">Novel<tspan class="sub" dx="8">% novel</tspan></text>
+<path d="M605.0 370.0H807.5" stroke="#c8d4d4" stroke-width="1.4"/>
+<text class="tick" x="599.0" y="374.0" text-anchor="end">0%</text>
+<path d="M605.0 260.0H807.5" stroke="#c8d4d4" stroke-width="1"/>
+<text class="tick" x="599.0" y="264.0" text-anchor="end">50%</text>
+<path d="M605.0 150.0H807.5" stroke="#c8d4d4" stroke-width="1"/>
+<text class="tick" x="599.0" y="154.0" text-anchor="end">100%</text>
+<path d="M608.0 370.0V263.3q0 -4 4 -4H648.6q4 0 4 4V370.0z" fill="#74898e"/>
+<text class="val" x="630.3" y="252.3" text-anchor="middle">50%</text>
+<path d="M658.6 370.0V249.9q0 -4 4 -4H699.2q4 0 4 4V370.0z" fill="#00a07f"/>
+<text class="val" x="680.9" y="238.9" text-anchor="middle">56%</text>
+<path d="M709.2 370.0V230.9q0 -4 4 -4H749.9q4 0 4 4V370.0z" fill="#6a4ce2"/>
+<text class="val" x="731.6" y="219.9" text-anchor="middle">65%</text>
+<path d="M759.9 370.0V193.3q0 -4 4 -4H800.5q4 0 4 4V370.0z" fill="#e0601f"/>
+<text class="val" x="782.2" y="182.3" text-anchor="middle">82%</text>
+<text class="panel" x="837.5" y="128">Quality<tspan class="sub" dx="8">mean score, 1–5</tspan></text>
+<path d="M877.5 370.0H1080.0" stroke="#c8d4d4" stroke-width="1.4"/>
+<text class="tick" x="871.5" y="374.0" text-anchor="end">1</text>
+<path d="M877.5 315.0H1080.0" stroke="#c8d4d4" stroke-width="1"/>
+<text class="tick" x="871.5" y="319.0" text-anchor="end">2</text>
+<path d="M877.5 260.0H1080.0" stroke="#c8d4d4" stroke-width="1"/>
+<text class="tick" x="871.5" y="264.0" text-anchor="end">3</text>
+<path d="M877.5 205.0H1080.0" stroke="#c8d4d4" stroke-width="1"/>
+<text class="tick" x="871.5" y="209.0" text-anchor="end">4</text>
+<path d="M877.5 150.0H1080.0" stroke="#c8d4d4" stroke-width="1"/>
+<text class="tick" x="871.5" y="154.0" text-anchor="end">5</text>
+<path d="M880.5 370.0V243.8q0 -4 4 -4H921.1q4 0 4 4V370.0z" fill="#74898e"/>
+<text class="val" x="902.8" y="232.8" text-anchor="middle">3.4</text>
+<path d="M931.1 370.0V273.0q0 -4 4 -4H971.8q4 0 4 4V370.0z" fill="#00a07f"/>
+<text class="val" x="953.4" y="262.0" text-anchor="middle">2.8</text>
+<path d="M981.8 370.0V263.2q0 -4 4 -4H1022.4q4 0 4 4V370.0z" fill="#6a4ce2"/>
+<text class="val" x="1004.1" y="252.2" text-anchor="middle">3.0</text>
+<path d="M1032.4 370.0V288.2q0 -4 4 -4H1073.0q4 0 4 4V370.0z" fill="#e0601f"/>
+<text class="val" x="1054.7" y="277.2" text-anchor="middle">2.6</text>
+<g id="post-mark"><rect x="0" y="400" width="1100" height="22" fill="#f3f6f4"/><text x="1086" y="414" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#8a9a9e">smus.com/idea-machine</text></g>
+</svg>

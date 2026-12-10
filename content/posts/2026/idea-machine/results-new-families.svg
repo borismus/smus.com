@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="552" viewBox="0 0 1100 552" role="img" aria-labelledby="title desc">
+<title id="title">New families found after diminishing returns, for 8 requests</title>
+<desc id="desc">8 requests, each counted from where its pile stopped finding new families. Electric foiling boat: more of the same 6, fill the gaps 7, novelty cells 5, novelty families 13; Hose sprinkler toy: more of the same 2, fill the gaps 11, novelty cells 3, novelty families 10; Soil dryness meter: more of the same 0, fill the gaps 6, novelty cells 1, novelty families 10; Portable drum kit: more of the same 2, fill the gaps 3, novelty cells 4, novelty families 2; Energy-to-heat demo: more of the same 0, fill the gaps 0, novelty cells 0, novelty families 5; Book highlighter: more of the same 0, fill the gaps 0, novelty cells 0, novelty families 3; Hairbrush: more of the same 0, fill the gaps 2, novelty cells 0, novelty families 0; Desk posture reminder: more of the same 0, fill the gaps 0, novelty cells 0, novelty families 0. Over all of them: more of the same 10 new families, fill the gaps 29, novelty cells 13, novelty families 43.</desc>
+<style>
+  text { font-family: Helvetica, Arial, sans-serif; fill: #182f36; }
+  .head { font-size: 22px; font-weight: bold; }
+  .panel { font-size: 14px; font-weight: bold; }
+  .leg { font-size: 15px; }
+  .val { font-size: 12.5px; font-weight: bold; }
+</style>
+<rect width="1100" height="530" fill="#f3f6f4"/>
+<text class="head" x="20" y="40" text-anchor="start">New families found after diminishing returns</text>
+<rect x="20" y="70" width="14" height="14" rx="3" fill="#74898e"/>
+<text class="leg" x="41" y="83">More of the same</text>
+<rect x="215.4" y="70" width="14" height="14" rx="3" fill="#00a07f"/>
+<text class="leg" x="236.4" y="83">Fill the gaps</text>
+<rect x="385.6" y="70" width="14" height="14" rx="3" fill="#6a4ce2"/>
+<text class="leg" x="406.6" y="83">Novelty cells</text>
+<rect x="555.8" y="70" width="14" height="14" rx="3" fill="#e0601f"/>
+<text class="leg" x="576.8" y="83">Novelty families</text>
+<path d="M20.0 270.0H267.0" stroke="#c8d4d4" stroke-width="1.4"/>
+<path d="M27.0 270.0V216.4q0 -3 3 -3H77.8q3 0 3 3V270.0z" fill="#74898e"/>
+<text class="val" x="53.9" y="208.4" text-anchor="middle">6</text>
+<path d="M86.8 270.0V207.0q0 -3 3 -3H137.5q3 0 3 3V270.0z" fill="#00a07f"/>
+<text class="val" x="113.6" y="199.0" text-anchor="middle">7</text>
+<path d="M146.5 270.0V225.9q0 -3 3 -3H197.2q3 0 3 3V270.0z" fill="#6a4ce2"/>
+<text class="val" x="173.4" y="217.9" text-anchor="middle">5</text>
+<path d="M206.2 270.0V150.4q0 -3 3 -3H257.0q3 0 3 3V270.0z" fill="#e0601f"/>
+<text class="val" x="233.1" y="142.4" text-anchor="middle">13</text>
+<text class="panel" x="143.5" y="292.0" text-anchor="middle">Electric foiling boat</text>
+<path d="M291.0 270.0H538.0" stroke="#c8d4d4" stroke-width="1.4"/>
+<path d="M298.0 270.0V254.1q0 -3 3 -3H348.8q3 0 3 3V270.0z" fill="#74898e"/>
+<text class="val" x="324.9" y="246.1" text-anchor="middle">2</text>
+<path d="M357.8 270.0V169.3q0 -3 3 -3H408.5q3 0 3 3V270.0z" fill="#00a07f"/>
+<text class="val" x="384.6" y="161.3" text-anchor="middle">11</text>
+<path d="M417.5 270.0V244.7q0 -3 3 -3H468.2q3 0 3 3V270.0z" fill="#6a4ce2"/>
+<text class="val" x="444.4" y="236.7" text-anchor="middle">3</text>
+<path d="M477.2 270.0V178.7q0 -3 3 -3H528.0q3 0 3 3V270.0z" fill="#e0601f"/>
+<text class="val" x="504.1" y="170.7" text-anchor="middle">10</text>
+<text class="panel" x="414.5" y="292.0" text-anchor="middle">Hose sprinkler toy</text>
+<path d="M562.0 270.0H809.0" stroke="#c8d4d4" stroke-width="1.4"/>
+<text class="val" x="595.9" y="265.0" text-anchor="middle">0</text>
+<path d="M628.8 270.0V216.4q0 -3 3 -3H679.5q3 0 3 3V270.0z" fill="#00a07f"/>
+<text class="val" x="655.6" y="208.4" text-anchor="middle">6</text>
+<path d="M688.5 270.0V263.6q0 -3 3 -3H739.2q3 0 3 3V270.0z" fill="#6a4ce2"/>
+<text class="val" x="715.4" y="255.6" text-anchor="middle">1</text>
+<path d="M748.2 270.0V178.7q0 -3 3 -3H799.0q3 0 3 3V270.0z" fill="#e0601f"/>
+<text class="val" x="775.1" y="170.7" text-anchor="middle">10</text>
+<text class="panel" x="685.5" y="292.0" text-anchor="middle">Soil dryness meter</text>
+<path d="M833.0 270.0H1080.0" stroke="#c8d4d4" stroke-width="1.4"/>
+<path d="M840.0 270.0V254.1q0 -3 3 -3H890.8q3 0 3 3V270.0z" fill="#74898e"/>
+<text class="val" x="866.9" y="246.1" text-anchor="middle">2</text>
+<path d="M899.8 270.0V244.7q0 -3 3 -3H950.5q3 0 3 3V270.0z" fill="#00a07f"/>
+<text class="val" x="926.6" y="236.7" text-anchor="middle">3</text>
+<path d="M959.5 270.0V235.3q0 -3 3 -3H1010.2q3 0 3 3V270.0z" fill="#6a4ce2"/>
+<text class="val" x="986.4" y="227.3" text-anchor="middle">4</text>
+<path d="M1019.2 270.0V254.1q0 -3 3 -3H1070.0q3 0 3 3V270.0z" fill="#e0601f"/>
+<text class="val" x="1046.1" y="246.1" text-anchor="middle">2</text>
+<text class="panel" x="956.5" y="292.0" text-anchor="middle">Portable drum kit</text>
+<path d="M20.0 480.0H267.0" stroke="#c8d4d4" stroke-width="1.4"/>
+<text class="val" x="53.9" y="475.0" text-anchor="middle">0</text>
+<text class="val" x="113.6" y="475.0" text-anchor="middle">0</text>
+<text class="val" x="173.4" y="475.0" text-anchor="middle">0</text>
+<path d="M206.2 480.0V435.9q0 -3 3 -3H257.0q3 0 3 3V480.0z" fill="#e0601f"/>
+<text class="val" x="233.1" y="427.9" text-anchor="middle">5</text>
+<text class="panel" x="143.5" y="502.0" text-anchor="middle">Energy-to-heat demo</text>
+<path d="M291.0 480.0H538.0" stroke="#c8d4d4" stroke-width="1.4"/>
+<text class="val" x="324.9" y="475.0" text-anchor="middle">0</text>
+<text class="val" x="384.6" y="475.0" text-anchor="middle">0</text>
+<text class="val" x="444.4" y="475.0" text-anchor="middle">0</text>
+<path d="M477.2 480.0V454.7q0 -3 3 -3H528.0q3 0 3 3V480.0z" fill="#e0601f"/>
+<text class="val" x="504.1" y="446.7" text-anchor="middle">3</text>
+<text class="panel" x="414.5" y="502.0" text-anchor="middle">Book highlighter</text>
+<path d="M562.0 480.0H809.0" stroke="#c8d4d4" stroke-width="1.4"/>
+<text class="val" x="595.9" y="475.0" text-anchor="middle">0</text>
+<path d="M628.8 480.0V464.1q0 -3 3 -3H679.5q3 0 3 3V480.0z" fill="#00a07f"/>
+<text class="val" x="655.6" y="456.1" text-anchor="middle">2</text>
+<text class="val" x="715.4" y="475.0" text-anchor="middle">0</text>
+<text class="val" x="775.1" y="475.0" text-anchor="middle">0</text>
+<text class="panel" x="685.5" y="502.0" text-anchor="middle">Hairbrush</text>
+<path d="M833.0 480.0H1080.0" stroke="#c8d4d4" stroke-width="1.4"/>
+<text class="val" x="866.9" y="475.0" text-anchor="middle">0</text>
+<text class="val" x="926.6" y="475.0" text-anchor="middle">0</text>
+<text class="val" x="986.4" y="475.0" text-anchor="middle">0</text>
+<text class="val" x="1046.1" y="475.0" text-anchor="middle">0</text>
+<text class="panel" x="956.5" y="502.0" text-anchor="middle">Desk posture reminder</text>
+<g id="post-mark"><rect x="0" y="530" width="1100" height="22" fill="#f3f6f4"/><text x="1086" y="544" text-anchor="end" font-family="Helvetica, Arial, sans-serif" font-size="12" fill="#8a9a9e">smus.com/idea-machine</text></g>
+</svg>
