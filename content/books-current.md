@@ -4,6 +4,92 @@ type: book
 ---
 
 ---
+title: The Nature of Technology by W. Brian Arthur
+rating: yes
+posted: Dec 14, 2026
+cover: /assets/book-covers/nature-of-technology.jpg
+---
+
+W. Brian Arthur's *The Nature of Technology* starts from the observation that there is no "-ology" of technology. We understand a CPU down to the electrons, and we know the history of the invention of CPUs in detail, but we lack a unified narrative of the process of technological invention and discovery. In this we are like pre-Darwinian naturalists: plenty of species catalogued, but no theory of how they came to be.
+
+This book fits into my recent binge on systematizing invention, a good addition to [TRIZ](/books/and-suddenly-the-inventor-appeared-by-genrikh-altshuller). It's long been on my to-read list and I found the first half well worth it. In it, Arthur lays out a compelling scaffold for how technological assemblies unfold via sub-assemblies of other technologies harnessing a pool of natural phenomena. Newly invented technologies reveal new natural phenomena, leading to yet more technologies. This results in a self-reinforcing feedback loop. The second half frames the economy as an expression of its technologies. It's provocative but light on mechanism, reading more like an abstract thesis than a practical model.
+
+*The Nature of Technology* also gave me ideas to fix a weakness of [invention.cards](https://invention.cards): edges between inventions can mean many different things depending on context. What if we embrace the assembly and phenomenon model?
+
+# Technologies as assemblies
+Arthur invokes Samuel Butler's *Darwin Among the Machines*, a half-joking attempt to apply evolution and natural selection to technology:
+
+> There is nothing which our infatuated race would desire more than to see a fertile union between two steam engines […] but the days of flirtation, courtship, and matrimony appear to be very remote.
+
+Unlike living organisms, new technologies don't result from remixes of their parents subject to mutation. No series of tweaks to a radio gets you radar, even though the two share most of their parts. Instead, new technologies are *combinations* of existing ones. A jet engine is made out of a compressor, a combustor, and a turbine, and each of those is an assembly too. The nesting also goes upward: the engine sits in an aircraft, the aircraft in a carrier air wing, the air wing in a carrier group.
+
+If invention is combination, the most interesting combinations come from distant fields. Specialists (Isaiah Berlin's hedgehogs) search their own field for incremental improvements. Foxes range widely and spot components a specialist would never think to look for.
+
+Arthur's assembly model answers "what is this made of?" but not "what makes it work?" That brings us to natural phenomena.
+
+# The natural phenomena feedback loop
+Arthur's second ingredient is that every assembly harnesses at least one natural phenomenon to function. A hammer harnesses the transfer of momentum. A laser harnesses stimulated emission, which nobody could use until we understood the deep nature of light. Newly harnessed phenomena are what inject energy into the assembly tree.
+
+Natural phenomena form a kind of heap. Some lie on the surface and get found by accident: early humans carried fire home from lightning strikes long before anyone could start a fire on their own, and anyone who struck flint against stone saw it break into a sharp edge. Others, like electromagnetic induction, are buried deep, and reaching them takes tools. Faraday needed a battery and a galvanometer to dig it out.
+
+The loop closes because the tools we use to dig are themselves technologies. Two examples:
+
+1. The [cathode-ray tube](https://invention.cards/cathode-rays) (assembly) was a glass vacuum tube built to study electrical discharge in rarified gases. In 1895, Wilhelm Röntgen noticed a screen across the room glowing even though the tube was wrapped in black cardboard: [X-radiation](https://invention.cards/x-rays) (phenomenon). Within months, that radiation was harnessed to create the X-ray machine (assembly).
+2. The [microscope](https://invention.cards/microscope) (assembly) was refined by Antonie van Leeuwenhoek, a draper who got into lenses by inspecting cloth through magnifying glasses. In the 1670s, he pointed his single lens microscopes at pond water and dental plaque and saw swarming "animalcules": [bacteria](https://invention.cards/bacteria) (phenomenon). Almost two centuries passed before Pasteur and Lister tied microbes to spoilage and infection, which led to [pasteurization](https://invention.cards/pasteurization) and [antiseptic surgery](https://invention.cards/antiseptic-surgery).
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 290" width="100%" style="max-width:740px" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, sans-serif" role="img" aria-labelledby="loop-t loop-d">
+<title id="loop-t">The technology–phenomena feedback loop</title>
+<desc id="loop-d">Natural phenomena are harnessed by technologies. Technologies reveal new phenomena and assemble into further technologies.</desc>
+<defs>
+<linearGradient id="loop-gP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6e6"/><stop offset="1" stop-color="#fde2b3"/></linearGradient>
+<linearGradient id="loop-gT" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef5fe"/><stop offset="1" stop-color="#cde0f9"/></linearGradient>
+<filter id="loop-sh" x="-20%" y="-30%" width="140%" height="170%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.12"/></filter>
+<marker id="loop-aP" viewBox="0 0 10 10" refX="10" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c27a12"/></marker>
+<marker id="loop-aT" viewBox="0 0 10 10" refX="10" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fbf"/></marker>
+</defs>
+<g fill="none" stroke-width="2.2" stroke-linecap="round">
+<path d="M175,120 C220,48 380,48 425,120" stroke="#c27a12" marker-end="url(#loop-aP)"/>
+<path d="M425,180 C380,252 220,252 175,180" stroke="#2f6fbf" marker-end="url(#loop-aT)"/>
+<path d="M570,134 C645,96 645,204 570,166" stroke="#2f6fbf" marker-end="url(#loop-aT)"/>
+</g>
+<g font-size="14" font-style="italic" fill="currentColor" opacity="0.7">
+<text x="300" y="54" text-anchor="middle">harnessed by</text>
+<text x="300" y="262" text-anchor="middle">reveal</text>
+<text x="634" y="150" dominant-baseline="central">assemble into</text>
+</g>
+<g filter="url(#loop-sh)">
+<rect x="40" y="120" width="190" height="60" rx="14" fill="url(#loop-gP)" stroke="#c27a12" stroke-width="1.5"/>
+<rect x="380" y="120" width="190" height="60" rx="14" fill="url(#loop-gT)" stroke="#2f6fbf" stroke-width="1.5"/>
+</g>
+<g font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central">
+<text x="135" y="150" fill="#7a4a06">Natural phenomena</text>
+<text x="475" y="150" fill="#1c4a85">Technologies</text>
+</g>
+</svg>
+
+Arthur also frames invention as matching. On one side is supply: the phenomena we've learned to harness. On the other is demand: human purposes, or what Clayton Christensen called "jobs to be done."
+
+# Implications for invention.cards
+The late 2026 version of [invention.cards](https://invention.cards) treats technologies as black boxes joined by arrows with vague semantics. An arrow from card A to card B says only that A mattered to B somehow. Steam engine → locomotive means the locomotive contains a steam engine. Newcomen engine → Watt engine means Watt improved on Newcomen's design. Telegraph → telephone means Bell was tinkering with one when he found the other. It even stretches to cover stone tools → art, a link so loose that the arrow can only mean "somehow, eventually." This vagueness is my least favorite part of the project.
+
+The flexibility of edges between cards does have clear benefits. It allows for a loose web of card types all enmeshed into something resembling a technological tree. Many existing cards wouldn't fit the narrower physical assembly model: pasteurization is a process, not an assembly; discovering a planet is neither an assembly nor a phenomenon, and invention.cards is drawn from [Asimov's Chronology of Science and Discovery](/books/asimovs-chronology-of-science-and-discovery/), which has dozens of such discoveries.
+
+Arthur's model suggests a revision of invention.cards focusing on physical assemblies and the natural phenomena that enable them. An Arthur-inspired tech tree could have much clearer bones:
+
+1. **Inventions are assemblies.** Instead of opaque nodes, an invention card has a list of sub-assemblies. A snowmobile has treads for traction, skis for sliding, handlebars for steering, and an internal combustion engine for power.
+2. **Every card defines a job to be done.** Both a jet engine and a propeller satisfy the job "provide thrust." Both handlebars and a steering wheel satisfy "direct heading." By specifying jobs, you can turn the tree from a visualizer into a combinatorial generator. Instead of just tracing history backwards, you can query across branches: what else can do this job?
+3. **Every card names the phenomenon it harnesses.** A microwave oven harnesses dielectric heating; a compass, geomagnetism. Jobs ask what else can do this job; phenomena ask the reverse: what else could this effect be good for?
+
+I've started prototyping an Arthur-inspired version of invention.cards, and it's already hitting a problem. Arthur deliberately defines technology broadly, as any means to fulfill a human purpose, processes included. But the graph needs to tell two relations apart: a locomotive *contains* a furnace, while steel *requires a furnace to make*. Tooling, refining, and the Bessemer process belong in a separate manufacturing graph, not the assembly tree. There is also the awkward question of whether to include the consumables in the assembly graph. Does a jet engine also "contain" kerosene?
+
+---
+
+In 1821, sick of error-riddled astronomical tables, Charles Babbage exclaimed: "I wish to God these calculations had been executed by steam." Steam was his era's **wonder-domain**, the default answer to every hard problem. Babbage's Difference Engine ended up hand-cranked, and a crucial idea for his later Analytical Engine came not from steam, but from weaving: the Jacquard loom's punched cards, which told the loom which threads to lift.
+
+"I wish this were done by AI" is our steam. Arthur's book is a reminder to look past the wonder-domain of our era, at the whole map of phenomena and technologies. The breakthrough you need may already be ordinary in a field you never thought to explore.
+
+
+---
 title: The Death of Ivan Ilyich by Lev Tolstoy
 rating: yes
 posted: Oct 31, 2026
