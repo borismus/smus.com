@@ -5,8 +5,88 @@
   <title>Boris Smus (Books)</title>
   <link href="https://smus.com/atom.xml" rel="self"/>
   <link href="https://smus.com"/>
-  <updated>2026-12-10T06:54:06-00:00</updated>
+  <updated>2026-12-14T23:42:01-00:00</updated>
   <id>https://smus.com/atom.xml</id>
+  
+  <entry>
+    <title>The Nature of Technology by W. Brian Arthur</title>
+    <author><name>Boris Smus</name></author>
+    <link href="https://smus.com/books/the-nature-of-technology-by-w-brian-arthur"/>
+    
+    <updated>2026-12-14T09:00:00-00:00</updated>
+    
+    <id>https://smus.com/books/the-nature-of-technology-by-w-brian-arthur</id>
+    <content type="html">
+      <![CDATA[
+      <div>
+        <p>W. Brian Arthur's <em>The Nature of Technology</em> starts from the observation that there is no "-ology" of technology. We understand a CPU down to the electrons, and we know the history of the invention of CPUs in detail, but we lack a unified narrative of the process of technological invention and discovery. In this we are like pre-Darwinian naturalists: plenty of species catalogued, but no theory of how they came to be.</p>
+<p>This book fits into my recent binge on systematizing invention, a good addition to <a href="/books/and-suddenly-the-inventor-appeared-by-genrikh-altshuller">TRIZ</a>. It's long been on my to-read list and I found the first half well worth it. In it, Arthur lays out a compelling scaffold for how technological assemblies unfold via sub-assemblies of other technologies harnessing a pool of natural phenomena. Newly invented technologies reveal new natural phenomena, leading to yet more technologies. This results in a self-reinforcing feedback loop. The second half frames the economy as an expression of its technologies. It's provocative but light on mechanism, reading more like an abstract thesis than a practical model.</p>
+<p><em>The Nature of Technology</em> also gave me ideas to fix a weakness of <a href="https://invention.cards">invention.cards</a>: edges between inventions can mean many different things depending on context. What if we embrace the assembly and phenomenon model?</p>
+<h1>Technologies as assemblies</h1>
+<p>Arthur invokes Samuel Butler's <em>Darwin Among the Machines</em>, a half-joking attempt to apply evolution and natural selection to technology:</p>
+<blockquote>
+<p>There is nothing which our infatuated race would desire more than to see a fertile union between two steam engines […] but the days of flirtation, courtship, and matrimony appear to be very remote.</p>
+</blockquote>
+<p>Unlike living organisms, new technologies don't result from remixes of their parents subject to mutation. No series of tweaks to a radio gets you radar, even though the two share most of their parts. Instead, new technologies are <em>combinations</em> of existing ones. A jet engine is made out of a compressor, a combustor, and a turbine, and each of those is an assembly too. The nesting also goes upward: the engine sits in an aircraft, the aircraft in a carrier air wing, the air wing in a carrier group.</p>
+<p>If invention is combination, the most interesting combinations come from distant fields. Specialists (Isaiah Berlin's hedgehogs) search their own field for incremental improvements. Foxes range widely and spot components a specialist would never think to look for.</p>
+<p>Arthur's assembly model answers "what is this made of?" but not "what makes it work?" That brings us to natural phenomena.</p>
+<h1>The natural phenomena feedback loop</h1>
+<p>Arthur's second ingredient is that every assembly harnesses at least one natural phenomenon to function. A hammer harnesses the transfer of momentum. A laser harnesses stimulated emission, which nobody could use until we understood the deep nature of light. Newly harnessed phenomena are what inject energy into the assembly tree.</p>
+<p>Natural phenomena form a kind of heap. Some lie on the surface and get found by accident: early humans carried fire home from lightning strikes long before anyone could start a fire on their own, and anyone who struck flint against stone saw it break into a sharp edge. Others, like electromagnetic induction, are buried deep, and reaching them takes tools. Faraday needed a battery and a galvanometer to dig it out.</p>
+<p>The loop closes because the tools we use to dig are themselves technologies. Two examples:</p>
+<ol>
+<li>The <a href="https://invention.cards/cathode-rays">cathode-ray tube</a> (assembly) was a glass vacuum tube built to study electrical discharge in rarified gases. In 1895, Wilhelm Röntgen noticed a screen across the room glowing even though the tube was wrapped in black cardboard: <a href="https://invention.cards/x-rays">X-radiation</a> (phenomenon). Within months, that radiation was harnessed to create the X-ray machine (assembly).</li>
+<li>The <a href="https://invention.cards/microscope">microscope</a> (assembly) was refined by Antonie van Leeuwenhoek, a draper who got into lenses by inspecting cloth through magnifying glasses. In the 1670s, he pointed his single lens microscopes at pond water and dental plaque and saw swarming "animalcules": <a href="https://invention.cards/bacteria">bacteria</a> (phenomenon). Almost two centuries passed before Pasteur and Lister tied microbes to spoilage and infection, which led to <a href="https://invention.cards/pasteurization">pasteurization</a> and <a href="https://invention.cards/antiseptic-surgery">antiseptic surgery</a>.</li>
+</ol>
+<p><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 290" width="100%" style="max-width:740px" font-family="ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, sans-serif" role="img" aria-labelledby="loop-t loop-d">
+<title id="loop-t">The technology–phenomena feedback loop</title>
+<desc id="loop-d">Natural phenomena are harnessed by technologies. Technologies reveal new phenomena and assemble into further technologies.</desc>
+<defs>
+<linearGradient id="loop-gP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff6e6"/><stop offset="1" stop-color="#fde2b3"/></linearGradient>
+<linearGradient id="loop-gT" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef5fe"/><stop offset="1" stop-color="#cde0f9"/></linearGradient>
+<filter id="loop-sh" x="-20%" y="-30%" width="140%" height="170%"><feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000" flood-opacity="0.12"/></filter>
+<marker id="loop-aP" viewBox="0 0 10 10" refX="10" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#c27a12"/></marker>
+<marker id="loop-aT" viewBox="0 0 10 10" refX="10" refY="5" markerUnits="userSpaceOnUse" markerWidth="11" markerHeight="11" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2f6fbf"/></marker>
+</defs>
+<g fill="none" stroke-width="2.2" stroke-linecap="round">
+<path d="M175,120 C220,48 380,48 425,120" stroke="#c27a12" marker-end="url(#loop-aP)"/>
+<path d="M425,180 C380,252 220,252 175,180" stroke="#2f6fbf" marker-end="url(#loop-aT)"/>
+<path d="M570,134 C645,96 645,204 570,166" stroke="#2f6fbf" marker-end="url(#loop-aT)"/>
+</g>
+<g font-size="14" font-style="italic" fill="currentColor" opacity="0.7">
+<text x="300" y="54" text-anchor="middle">harnessed by</text>
+<text x="300" y="262" text-anchor="middle">reveal</text>
+<text x="634" y="150" dominant-baseline="central">assemble into</text>
+</g>
+<g filter="url(#loop-sh)">
+<rect x="40" y="120" width="190" height="60" rx="14" fill="url(#loop-gP)" stroke="#c27a12" stroke-width="1.5"/>
+<rect x="380" y="120" width="190" height="60" rx="14" fill="url(#loop-gT)" stroke="#2f6fbf" stroke-width="1.5"/>
+</g>
+<g font-size="17" font-weight="600" text-anchor="middle" dominant-baseline="central">
+<text x="135" y="150" fill="#7a4a06">Natural phenomena</text>
+<text x="475" y="150" fill="#1c4a85">Technologies</text>
+</g>
+</svg></p>
+<p>Arthur also frames invention as matching. On one side is supply: the phenomena we've learned to harness. On the other is demand: human purposes, or what Clayton Christensen called "jobs to be done."</p>
+<h1>Implications for invention.cards</h1>
+<p>The late 2026 version of <a href="https://invention.cards">invention.cards</a> treats technologies as black boxes joined by arrows with vague semantics. An arrow from card A to card B says only that A mattered to B somehow. Steam engine → locomotive means the locomotive contains a steam engine. Newcomen engine → Watt engine means Watt improved on Newcomen's design. Telegraph → telephone means Bell was tinkering with one when he found the other. It even stretches to cover stone tools → art, a link so loose that the arrow can only mean "somehow, eventually." This vagueness is my least favorite part of the project.</p>
+<p>The flexibility of edges between cards does have clear benefits. It allows for a loose web of card types all enmeshed into something resembling a technological tree. Many existing cards wouldn't fit the narrower physical assembly model: pasteurization is a process, not an assembly; discovering a planet is neither an assembly nor a phenomenon, and invention.cards is drawn from <a href="/books/asimovs-chronology-of-science-and-discovery/">Asimov's Chronology of Science and Discovery</a>, which has dozens of such discoveries.</p>
+<p>Arthur's model suggests a revision of invention.cards focusing on physical assemblies and the natural phenomena that enable them. An Arthur-inspired tech tree could have much clearer bones:</p>
+<ol>
+<li><strong>Inventions are assemblies.</strong> Instead of opaque nodes, an invention card has a list of sub-assemblies. A snowmobile has treads for traction, skis for sliding, handlebars for steering, and an internal combustion engine for power.</li>
+<li><strong>Every card defines a job to be done.</strong> Both a jet engine and a propeller satisfy the job "provide thrust." Both handlebars and a steering wheel satisfy "direct heading." By specifying jobs, you can turn the tree from a visualizer into a combinatorial generator. Instead of just tracing history backwards, you can query across branches: what else can do this job?</li>
+<li><strong>Every card names the phenomenon it harnesses.</strong> A microwave oven harnesses dielectric heating; a compass, geomagnetism. Jobs ask what else can do this job; phenomena ask the reverse: what else could this effect be good for?</li>
+</ol>
+<p>I've started prototyping an Arthur-inspired version of invention.cards, and it's already hitting a problem. Arthur deliberately defines technology broadly, as any means to fulfill a human purpose, processes included. But the graph needs to tell two relations apart: a locomotive <em>contains</em> a furnace, while steel <em>requires a furnace to make</em>. Tooling, refining, and the Bessemer process belong in a separate manufacturing graph, not the assembly tree. There is also the awkward question of whether to include the consumables in the assembly graph. Does a jet engine also "contain" kerosene?</p>
+<hr />
+<p>In 1821, sick of error-riddled astronomical tables, Charles Babbage exclaimed: "I wish to God these calculations had been executed by steam." Steam was his era's <strong>wonder-domain</strong>, the default answer to every hard problem. Babbage's Difference Engine ended up hand-cranked, and a crucial idea for his later Analytical Engine came not from steam, but from weaving: the Jacquard loom's punched cards, which told the loom which threads to lift.</p>
+<p>"I wish this were done by AI" is our steam. Arthur's book is a reminder to look past the wonder-domain of our era, at the whole map of phenomena and technologies. The breakthrough you need may already be ordinary in a field you never thought to explore.</p>
+
+        
+      </div>
+      ]]>
+    </content>
+  </entry>
   
   <entry>
     <title>Is Memento Mori Futile?</title>
@@ -3556,97 +3636,6 @@ Was how to shoot somebody who outdrew you.</p>
 </ul>
 </li>
 </ul>
-
-        
-      </div>
-      ]]>
-    </content>
-  </entry>
-  
-  <entry>
-    <title>The Burnout Society by Byung-Chul Han</title>
-    <author><name>Boris Smus</name></author>
-    <link href="https://smus.com/books/the-burnout-society-by-byung-chul-han"/>
-    
-    <updated>2023-10-25T09:00:00-00:00</updated>
-    
-    <id>https://smus.com/books/the-burnout-society-by-byung-chul-han</id>
-    <content type="html">
-      <![CDATA[
-      <div>
-        <p>Some interesting ideas in this philosophical pamphlet, but they are atomized and not woven into a strong coherent argument. The book is not especially well written: rambling and repetitive and lacking structure. I'd recommend a shorter summary (hello, you're welcome) or listening to <a href="https://www.youtube.com/watch?v=Jm56nQ31kBk">Episode 188 of Philosophize This</a>, which is what turned me onto Byung-Chul Han in the first place.</p>
-<h1>Modernity suffers from too much positivity</h1>
-<p>Human societies operate like the immune system. Just like the immune system's goal is to determine which cells are part of the organism and which aren't, societies do the same at a higher level of organization. Societies historically are based on an identity. Some people are part of the in-group, and others are not.</p>
-<p>If an immune system is not working properly, the organism becomes infected with disease. Similarly, as contemporary society shifts to be more inclusive, "otherness is being replaced with difference", and societies and individuals living in them lose their identity. Because of this shift, we live in a time that is "poor in negativity". And so, unlike the pathologies of yore that are borne from excess negativity, modernity suffers from too much positivity. I don't think Han takes this in a xenophobic direction, but I can definitely see the potential for this strain of thinking.</p>
-<p>This rhymes a bit with toxic positivity, which errs too much on being outwardly positive, no matter how dire the circumstances. It also reminds me of modern censorship tactics (eg. <a class="wiki" href="https://z3.ca/Flood_the_zone_with_shit">Flood the zone with shit</a>).</p>
-<blockquote>
-<p>The violence of positivity does not deprive, it saturates; it does not exclude, it exhausts.</p>
-</blockquote>
-<p>Depression, ADHD, and burnout syndrome point to excess positivity:</p>
-<blockquote>
-<p>Today’s society is no longer Foucault’s disciplinary world of hospitals, madhouses, prisons, barracks, and factories. It has long been replaced by another regime, namely a society of fitness studios, office towers, banks, airports, shopping malls, and genetic laboratories.</p>
-</blockquote>
-<p>People living in a society which glorifies the idea that nothing is impossible are likely to set unreasonable expectations for themselves. This leads to a downward spiral of disappointment, and ultimately depression.</p>
-<blockquote>
-<p>Also, its inhabitants are no longer “obedience-subjects” but “achievement-subjects.” They are entrepreneurs of themselves [...] Excess work and performance escalate into auto-exploitation. This is more efficient than allo-exploitation, for the feeling of freedom attends it. The exploiter is simultaneously the exploited. Perpetrator and victim can no longer be distinguished.</p>
-</blockquote>
-<h1>Against multitasking</h1>
-<p>Han compares modernity's demands to multi-task with the state of nature, in which animals must divide its attention between many activities:</p>
-<blockquote>
-<p>That is why animals are incapable of contemplative immersion: either they are eating or they are copulating.</p>
-</blockquote>
-<p>This state of being is incompatible with maintaining and creating culture, creative work, and mental health. Han criticizes Arendt's and Nietzsche's endorsement of the active life, instead favoring the contemplative life.</p>
-<blockquote>
-<p>Culture presumes an environment in which deep attention is possible. Increasingly, such immersive reflection is being displaced by an entirely different form of attention: hyperattention. A rash change of focus between different tasks, sources of information, and processes characterizes this scattered mode of awareness.</p>
-</blockquote>
-<p>This reminds me a lot of a few books:</p>
-<ul>
-<li><a href="/books/creativity-by-mihaly-csikszentmihalyi/">Creativity — Flow and the Psychology of Discovery and Invention by Mihaly Csikszentmihalyi</a></li>
-<li><a href="/books/deep-work-by-cal-newport/">Deep Work by Cal Newport</a></li>
-<li>And of course <a href="https://www.youtube.com/watch?v=YJg02ivYzSs">HYPER-REALITY</a></li>
-</ul>
-<h1>Negative emotions can be good</h1>
-<ul>
-<li>Too much positivity weakens feelings such as dread and mourning, which are important parts of the human experience.</li>
-<li>In Zen meditation, one attempts to free the mind of thoughts to "achieve the pure negativity of not-to".</li>
-</ul>
-<p>Even rage can be good. Han writes that part of the problem of too much positivity is that we are losing the capacity for rage. Surprisingly, he interprets rage in a positive light. Perhaps there is something lost a bit in translation:</p>
-<blockquote>
-<p>Rage is the capacity to interrupt a given state and make a new state begin. Today it is yielding more and more to offense or annoyance [Ärgernis], “having a beef,” which proves incapable of effecting decisive change.</p>
-</blockquote>
-<p>Defined this way, my mind goes to rage-quitting a job, which is less negative than say, road rage or a raging rampage. Indeed, when you notice negative emotions arise, that can be a catalyst for change.</p>
-<h1>Two types of tiredness</h1>
-<p>Han suggests that there are two kinds of tiredness. I don’t want to be tired of you. I want to be tired with you.</p>
-<ol>
-<li>"I-tiredness" is the tiredness of an exhausted ego. As in, I'm tired of you, a separating an isolating kind of fatigue.</li>
-<li>"We-tiredness" after <a href="https://www.goodreads.com/en/book/show/874779">Handke</a> is a collective deep tiredness which brings wonder back into the world.</li>
-</ol>
-<p>Han describes the difference in his usual cryptic style:</p>
-<blockquote>
-<p>The tiredness of exhaustion is the tiredness of positive potency. It makes one incapable of doing something. Tiredness that inspires is tiredness of negative potency, namely of not-to.</p>
-</blockquote>
-<p>To Han, The Sabbath is a dedicated space-time for collective deep tiredness built into the Jewish week. This resonates with me and reminds me a lot of Heschel's ideas in <a href="/books/the-sabbath-by-heschel/">The Sabbath by Heschel</a>.</p>
-<p>Han ties this I-tiredness to the war the achievement society individual wages on himself. He invokes a very short story by Kafka called Prometheus (see <a class="wiki" href="https://z3.ca/Kafka_parables_notes">Kafka parables notes</a>), in which “The gods grew weary, the eagles grew weary, the wound closed wearily.” Han comments:</p>
-<blockquote>
-<p>As everyone knows, Prometheus also brought work to mankind when he gave mortals the gift of fire. Today’s achievement-subject deems itself free when in fact it is bound like Prometheus. The eagle that consumes an ever-regrowing liver can be interpreted as the subject’s alter ego. Viewed in this way, the relation between Prometheus and the eagle represents a relation of self-exploitation.</p>
-</blockquote>
-<h1>Achievement society</h1>
-<p>In a somewhat wayward way, Han brings us to the main thesis of the book, which is that modern society is no longer a negative disciplinary society (thou shalt not X), but rather a positive, achievement society (you can be anything you want to be). He rehashes the same point many times over:</p>
-<ul>
-<li>Our society has eliminated the commanding Other in exchange for the self-starting entrepreneur.</li>
-<li>The late-modern achievement-subject [...] liberates itself into a project. However, the change from subject to project does not make power or violence disappear. Auto-compulsion, which presents itself as freedom, takes the place of allo-compulsion.</li>
-<li>Achievement society is the society of self-exploitation.</li>
-<li>The achievement-subject exploits itself until it burns out.</li>
-<li>The achievement-subject that understands itself as its own master, as homo liber, turns out to be homo sacer.</li>
-<li>The achievement-subject is simultaneously perpetrator and victim, master and slave. Freedom and violence now coincide.</li>
-<li>The project turns out to be a projectile that the achievement-subject is aiming at itself (haha — nice wordplay)</li>
-</ul>
-<p>Han suggests that depression is caused by becoming “exhausted by his sovereignty”, tired from the constant need for initiative.</p>
-<p>Han dunks on Freud and declares psychoanalysis obsolete. If I was more versed in psychoanalysis I might be more capable of understanding convoluted phrases like:</p>
-<blockquote>
-<p>It proves quite easy to withdraw the weakened libido from the Other and to use it to cathect new objects. There is no need for drawn-out, pain-filled “dream work.”</p>
-</blockquote>
-<p>My assessment from the first read is "great ideas poorly assembled". Maybe it flows better in the original German?</p>
 
         
       </div>
